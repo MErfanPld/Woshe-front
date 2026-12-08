@@ -1,0 +1,482 @@
+/* =========================================================
+   Breadcrumb
+   ========================================================= */
+.sp-crumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: var(--mute);
+  padding-top: 7rem;
+  padding-bottom: 2.4rem;
+}
+
+.sp-crumb a {
+  color: var(--mute);
+  transition: color 0.3s ease;
+}
+
+.sp-crumb a:hover {
+  color: var(--ink);
+}
+
+.sp-crumb span {
+  opacity: 0.5;
+}
+
+/* =========================================================
+   Main layout
+   ========================================================= */
+.sp-main {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 6vw;
+  align-items: start;
+  padding-bottom: 9rem;
+}
+
+.sp-gallery {
+  display: grid;
+  grid-template-columns: 4.2rem 1fr;
+  gap: 1.2rem;
+  align-items: start;
+}
+
+.sp-thumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  position: sticky;
+  top: 7rem;
+}
+
+.sp-thumb {
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+  background: var(--bg-2) center / cover no-repeat;
+  opacity: 0.55;
+  outline: 1px solid transparent;
+  outline-offset: 3px;
+  transition: opacity 0.4s ease, outline-color 0.4s ease;
+}
+
+.sp-thumb:hover {
+  opacity: 0.85;
+}
+
+.sp-thumb.active {
+  opacity: 1;
+  outline-color: rgba(90, 74, 56, 0.45);
+}
+
+.sp-stage {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  background: #e9dccb;
+  max-width: 34rem;
+}
+
+.sp-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  cursor: zoom-in;
+  transition: opacity 0.5s ease;
+}
+
+.sp-info {
+  position: sticky;
+  top: 7.5rem;
+  max-width: 24rem;
+}
+
+.sp-info .eyebrow {
+  font-size: 0.62rem;
+  letter-spacing: 0.3em;
+  color: var(--mute);
+  margin-bottom: 1.3rem;
+}
+
+.sp-name {
+  font-family: var(--latin);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  color: var(--ink);
+  direction: ltr;
+  text-align: right;
+}
+
+.sp-sku {
+  display: block;
+  font-family: var(--latin);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  color: var(--mute);
+  margin-top: 0.5rem;
+  direction: ltr;
+  text-align: right;
+}
+
+.sp-price {
+  margin-top: 1.6rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  color: var(--ink);
+}
+
+.sp-amount {
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
+}
+
+.sp-price small {
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: var(--mute);
+}
+
+.sp-rule {
+  display: block;
+  height: 1px;
+  background: var(--line);
+  margin: 2rem 0;
+}
+
+.sp-desc {
+  font-size: 0.84rem;
+  line-height: 2.2;
+  color: var(--ink-soft);
+  margin-bottom: 1.6rem;
+}
+
+.sp-opt {
+  margin-bottom: 1.6rem;
+}
+
+.sp-opt-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.74rem;
+  font-weight: 300;
+  color: var(--mute);
+  margin-bottom: 0.9rem;
+}
+
+.sp-opt-head b {
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.sp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.sp-chip {
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 0.76rem;
+  color: var(--ink-soft);
+  border: 1px solid var(--line);
+  padding: 0.55rem 1.1rem;
+  transition: border-color 0.35s ease, color 0.35s ease;
+}
+
+.sp-chip:hover {
+  border-color: rgba(90, 74, 56, 0.4);
+  color: var(--ink);
+}
+
+.sp-chip.active {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.sp-note {
+  display: block;
+  margin-bottom: 2rem;
+}
+
+.sp-note-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 0.74rem;
+  font-weight: 300;
+  color: var(--mute);
+  margin-bottom: 0.4rem;
+}
+
+.sp-count {
+  font-style: normal;
+  font-family: var(--latin);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+}
+
+.sp-note textarea {
+  width: 100%;
+  resize: none;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  padding: 0.6rem 0;
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 0.82rem;
+  line-height: 1.9;
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.35s ease;
+  min-height: 4.4rem;
+}
+
+.sp-note textarea::placeholder {
+  color: var(--mute);
+  opacity: 0.8;
+}
+
+.sp-note textarea:focus {
+  border-color: rgba(90, 74, 56, 0.55);
+}
+
+.sp-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 2.4rem;
+}
+
+.sp-btn {
+  width: 100%;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  padding: 1rem 1.2rem;
+  text-align: center;
+  transition: background-color 0.4s ease, color 0.4s ease, border-color 0.4s ease;
+}
+
+.sp-btn--buy {
+  background: var(--ink);
+  color: #f7f1e7;
+  border: 1px solid var(--ink);
+}
+
+.sp-btn--buy:hover {
+  background: transparent;
+  color: var(--ink);
+}
+
+.sp-btn--pp {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid rgba(90, 74, 56, 0.4);
+}
+
+.sp-btn--pp:hover {
+  border-color: var(--ink);
+}
+
+.sp-btn .pp-word {
+  font-family: var(--latin);
+  font-style: italic;
+  letter-spacing: 0.01em;
+  margin-inline-start: 0.25rem;
+}
+
+.sp-acc {
+  border-top: 1px solid var(--line);
+}
+
+.sp-acc details {
+  border-bottom: 1px solid var(--line);
+}
+
+.sp-acc summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.05rem 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--ink);
+}
+
+.sp-acc summary::-webkit-details-marker {
+  display: none;
+}
+
+.sp-plus {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  flex: none;
+}
+
+.sp-plus::before,
+.sp-plus::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--ink-soft);
+  transition: transform 0.4s ease;
+}
+
+.sp-plus::after {
+  transform: rotate(90deg);
+}
+
+details[open] .sp-plus::after {
+  transform: rotate(0);
+}
+
+.sp-acc details > *:not(summary) {
+  padding-bottom: 1.3rem;
+  animation: accIn 0.5s ease;
+}
+
+.sp-acc p,
+.sp-care li {
+  font-size: 0.8rem;
+  font-weight: 300;
+  line-height: 2.1;
+  color: var(--ink-soft);
+}
+
+.sp-care {
+  list-style: none;
+}
+
+.sp-care li {
+  padding-inline-start: 1rem;
+  position: relative;
+}
+
+.sp-care li::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 1.05em;
+  width: 4px;
+  height: 1px;
+  background: var(--mute);
+}
+
+.sp-contact {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: 1.4rem;
+  row-gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 300;
+}
+
+.sp-contact dt {
+  color: var(--mute);
+}
+
+.sp-contact dd {
+  margin: 0;
+  color: var(--ink);
+  text-align: left;
+}
+
+.sp-contact dd a {
+  direction: ltr;
+  display: inline-block;
+}
+
+/* ---------- Related ---------- */
+.sp-related {
+  padding-top: 6rem;
+  padding-bottom: 8rem;
+  border-top: 1px solid var(--line);
+}
+
+.sp-sec-head {
+  text-align: center;
+  margin-bottom: 3.4rem;
+}
+
+.sp-sec-head .eyebrow {
+  font-size: 0.62rem;
+  letter-spacing: 0.32em;
+  color: var(--mute);
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.sp-sec-head h2 {
+  font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+  font-weight: 300;
+  color: var(--ink);
+}
+
+/* ---------- Lightbox ---------- */
+.sp-lb {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(244, 236, 226, 0.96);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.35s ease, visibility 0s linear 0.35s;
+  direction: ltr;
+}
+
+.sp-lb.is-open {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.35s ease;
+}
+
+.sp-lb-img {
+  max-width: min(88vw, 60rem);
+  max-height: 86vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.sp-lb button {
+  position: absolute;
+  top: 1.2rem;
+  right: 1.2rem;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  opacity: 0.75;
+  font-size: 1.2rem;
+}
+
+.sp-lb button:hover {
+  opacity: 1;
+}

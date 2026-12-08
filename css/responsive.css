@@ -1,0 +1,690 @@
+/* =========================================================
+   Laptop (<= 1280px)
+   ========================================================= */
+@media (max-width: 1280px) {
+  :root {
+    --pad: 5vw;
+  }
+
+  .bento {
+    grid-template-rows: auto 22vw 22vw 22vw 22vw;
+  }
+}
+
+/* =========================================================
+   Small laptop / large tablet (<= 1024px)
+   ========================================================= */
+@media (max-width: 1024px) {
+  .foot-grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    row-gap: 2.4rem;
+  }
+
+  .foot-grid .fcol {
+    border-inline-start: none;
+    padding: 0;
+  }
+
+  .foot-grid .fbadge {
+    grid-column: 1 / -1;
+  }
+
+  .bs-slide {
+    flex: 0 0 calc((100% - 2.4rem) / 3.2);
+  }
+
+  .p-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .cat-row {
+    grid-template-columns: 14rem 1fr auto;
+    gap: 1.6rem;
+  }
+}
+
+/* =========================================================
+   Tablet (<= 900px)
+   ========================================================= */
+@media (max-width: 900px) {
+  .hero {
+    height: 80vh;
+    min-height: 480px;
+  }
+
+  /* ---------- Bento → 2 columns ---------- */
+  .bento {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 50vw 50vw 50vw 50vw;
+  }
+
+  .t7 {
+    grid-column: 1 / 3;
+    grid-row: 1 / 2;
+    aspect-ratio: 1200 / 800;
+  }
+
+  .t1 {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+  }
+
+  .t2 {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+  }
+
+  .t3 {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+  }
+
+  .t4 {
+    grid-column: 1 / 3;
+    grid-row: 4 / 5;
+  }
+
+  .t5 {
+    grid-column: 1 / 2;
+    grid-row: 5 / 6;
+  }
+
+  .t6 {
+    grid-column: 2 / 3;
+    grid-row: 5 / 6;
+  }
+
+  /* روی موبایل نسخه‌ی برش‌خورده‌ی تصاویر استفاده می‌شود */
+  .bento .tile-bg {
+    background-image: var(--tile-m, var(--tile-d));
+  }
+
+  /* ---------- Editorial ---------- */
+  .editorial {
+    min-height: auto;
+    padding: 3rem 0;
+  }
+
+  .editorial .wrap {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+  }
+
+  .editorial .panel {
+    height: 52vw;
+    min-height: 240px;
+  }
+
+  .editorial .copy {
+    max-width: none;
+  }
+
+  #cacao .copy {
+    order: 1;
+  }
+
+  #cacao .panel {
+    order: 2;
+  }
+
+  /* ---------- Royal ---------- */
+  .royal-full {
+    height: 70vh;
+    min-height: 480px;
+  }
+
+  .royal-overlay p {
+    white-space: normal;
+  }
+
+  /* ---------- Occasions ---------- */
+  .occasions {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .occasions-section {
+    padding-top: 5rem;
+  }
+
+  .occasions-wrap {
+    padding-bottom: 5rem;
+  }
+
+  .occ h3 {
+    font-size: 0.95rem;
+  }
+
+  /* ---------- Misc grid sections ---------- */
+  .branches {
+    grid-template-columns: 1fr;
+    gap: 2.2rem;
+  }
+
+  .branch .frame {
+    height: 52vw;
+    min-height: 220px;
+  }
+
+  .insta-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .bestsellers {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .bs-slide {
+    flex: 0 0 calc((100% - 1.2rem) / 1.9);
+  }
+
+  .bs-head {
+    align-items: center;
+  }
+
+  .instagram-section {
+    padding-top: 5rem;
+  }
+
+  /* ---------- Inner hero ---------- */
+  .c-hero {
+    min-height: 70vh;
+    padding: 8rem 0 6rem;
+  }
+
+  .c-hero h1 {
+    font-size: clamp(2rem, 7vw, 2.8rem);
+  }
+
+  .c-lead {
+    font-size: 0.84rem;
+  }
+
+  /* ---------- Collection rows ---------- */
+  .c-rows {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+  }
+
+  .c-row,
+  .c-row--alt {
+    display: block;
+    margin-bottom: 6rem;
+  }
+
+  .c-row .c-media,
+  .c-row--alt .c-media {
+    margin: 0 calc(-1 * var(--pad)) !important;
+    order: 0;
+  }
+
+  .c-copy {
+    margin-top: 2rem;
+    max-width: none;
+  }
+
+  .c-media {
+    aspect-ratio: 100 / 62;
+  }
+
+  /* ---------- Product grid ---------- */
+  .p-grid {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 0.9rem;
+    row-gap: 2.6rem;
+  }
+
+  /* ---------- Product page ---------- */
+  .sp-main {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+    padding-bottom: 5rem;
+  }
+
+  .sp-gallery {
+    display: block;
+    margin: 0 calc(-1 * var(--pad));
+  }
+
+  .sp-thumbs {
+    display: none;
+  }
+
+  .sp-stage {
+    aspect-ratio: 4 / 5;
+    max-width: none;
+  }
+
+  .sp-info {
+    position: static;
+    max-width: none;
+  }
+
+  .sp-crumb {
+    padding-top: 6rem;
+  }
+
+  /* ---------- Branch detail ---------- */
+  .fr-visit,
+  .fr-gallery {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding-bottom: 4rem;
+  }
+
+  .fr-intro {
+    padding-bottom: 3rem;
+  }
+
+  .fr-ph--map {
+    aspect-ratio: 4 / 3;
+  }
+
+  .j-layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .j-index {
+    display: none;
+  }
+
+  .c-journal {
+    padding-top: 4.5rem;
+    padding-bottom: 6rem;
+    margin-top: 1rem;
+  }
+
+  .j-head {
+    margin-bottom: 3rem;
+  }
+
+  .j-ch {
+    margin-bottom: 4rem;
+  }
+
+  /* ---------- Categories ---------- */
+  .cat-row {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+  }
+
+  .cat-row .cr-arrow {
+    display: none;
+  }
+
+  .cat-occ-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cats-page {
+    padding-top: 7rem;
+    padding-bottom: 5rem;
+  }
+
+  /* ---------- Footer ---------- */
+  .foot-grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 2rem;
+  }
+
+  .foot-grid .fcontact {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer {
+    padding-top: 3.6rem;
+  }
+
+  .fcontact dl {
+    grid-template-columns: 1fr;
+  }
+
+  .fcontact dt {
+    margin-top: 0.6rem;
+  }
+
+  /* ---------- Header ---------- */
+  .site-header .bar {
+    padding: 1.2rem var(--pad);
+  }
+
+  .site-header .wordmark {
+    font-size: 1.1rem;
+  }
+
+  .site-header .icons {
+    gap: 0.95rem;
+  }
+
+  .site-header .icons svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .menu-panel,
+  .cart-panel {
+    width: 100%;
+  }
+
+  .search-panel {
+    margin-top: 4vh;
+  }
+}
+
+/* =========================================================
+   Mobile (<= 560px)
+   ========================================================= */
+@media (max-width: 560px) {
+  :root {
+    --pad: 6vw;
+    --header-h: 3.8rem;
+  }
+
+  body {
+    line-height: 1.85;
+  }
+
+  .hero {
+    height: 100svh;
+    min-height: 500px;
+  }
+
+  .hero-scroll {
+    bottom: 1.4rem;
+    font-size: 0.54rem;
+  }
+
+  .paypal {
+    padding: 3rem 0;
+  }
+
+  .paypal hr:first-child {
+    margin-bottom: 3rem;
+  }
+
+  .paypal hr:last-child {
+    margin-top: 3rem;
+  }
+
+  .paypal p {
+    font-size: 0.82rem;
+  }
+
+  .paypal .number {
+    font-size: 0.92rem;
+    padding: 0.85rem 1.4rem;
+    letter-spacing: 0.14em;
+  }
+
+  .cat-head {
+    margin-bottom: 2rem;
+  }
+
+  .cat-head .eyebrow {
+    font-size: 0.74rem;
+  }
+
+  .bento {
+    gap: 0.7rem;
+    grid-template-rows: auto 62vw 62vw 62vw 62vw;
+  }
+
+  .bento .tile::before {
+    inset: 10px;
+  }
+
+  .editorial .copy h2 {
+    font-size: 1.55rem;
+  }
+
+  .editorial .copy p {
+    font-size: 0.86rem;
+  }
+
+  .royal-full {
+    height: 78vh;
+    min-height: 460px;
+  }
+
+  .royal-overlay h2 {
+    font-size: 3.1rem;
+  }
+
+  .royal-overlay p {
+    font-size: 0.84rem;
+  }
+
+  .royal-full .royal-btn {
+    bottom: 2.2rem;
+  }
+
+  .occasions .occ {
+    padding: 2.4rem 0.8rem 2rem;
+  }
+
+  .occ .mark {
+    margin-bottom: 1rem;
+  }
+
+  .occ h3 {
+    font-size: 0.88rem;
+  }
+
+  .occ p {
+    font-size: 0.68rem;
+  }
+
+  .occ-head h2 {
+    font-size: 1.6rem;
+  }
+
+  .beyond {
+    height: 44vh;
+    min-height: 260px;
+  }
+
+  .bs-slide {
+    flex: 0 0 68%;
+  }
+
+  .bs-title {
+    font-size: 1.15rem;
+  }
+
+  .bs-slide-info h3 {
+    font-size: 0.92rem;
+  }
+
+  .insta-head h2 {
+    font-size: 1.6rem;
+  }
+
+  .c-hero {
+    min-height: 62vh;
+    padding: 7rem 0 4.5rem;
+  }
+
+  .c-hero .eyebrow {
+    margin-bottom: 1.6rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.28em;
+  }
+
+  .c-hero h1 {
+    font-size: 1.9rem;
+    line-height: 1.35;
+  }
+
+  .c-hero-latin {
+    font-size: 0.64rem;
+    letter-spacing: 0.4em;
+    margin-top: 1rem;
+  }
+
+  .c-rule {
+    margin: 1.9rem auto;
+  }
+
+  .c-lead {
+    font-size: 0.8rem;
+    line-height: 2.2;
+  }
+
+  .c-row,
+  .c-row--alt {
+    margin-bottom: 4.5rem;
+  }
+
+  .c-copy h2 {
+    font-size: 1.4rem;
+  }
+
+  .c-copy p {
+    font-size: 0.82rem;
+    line-height: 2.2;
+  }
+
+  .p-toolbar {
+    padding-bottom: 1.6rem;
+    margin-bottom: 2rem;
+  }
+
+  .p-chip {
+    font-size: 0.72rem;
+    padding: 0.42rem 0.8rem;
+  }
+
+  .p-name {
+    font-size: 0.78rem;
+  }
+
+  .p-price {
+    font-size: 0.72rem;
+  }
+
+  .sp-crumb {
+    font-size: 0.66rem;
+    padding-bottom: 1.6rem;
+  }
+
+  .sp-gallery {
+    margin: 0 calc(-1 * var(--pad));
+  }
+
+  .sp-name {
+    font-size: 0.98rem;
+  }
+
+  .sp-acc summary {
+    font-size: 0.76rem;
+  }
+
+  .sp-related {
+    padding-top: 3.5rem;
+    padding-bottom: 4rem;
+  }
+
+  .branches {
+    gap: 1.8rem;
+  }
+
+  .branch p {
+    font-size: 0.86rem;
+  }
+
+  .fr-info h2 {
+    font-size: 1.35rem;
+  }
+
+  .ct-lines li {
+    grid-template-columns: 1fr;
+    gap: 0.2rem;
+    font-size: 0.8rem;
+  }
+
+  .ct-map {
+    font-size: 0.72rem;
+    padding: 0.5rem 0.85rem;
+  }
+
+  .j-ch h2 {
+    font-size: 1.1rem;
+  }
+
+  .j-head-title {
+    font-size: 1.2rem;
+  }
+
+  .foot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .foot-grid .fcontact {
+    grid-column: auto;
+  }
+
+  .site-footer {
+    padding: 3rem 0 1.6rem;
+  }
+
+  .foot-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+    font-size: 0.68rem;
+  }
+
+  .auth-page {
+    padding: 6rem 5vw 3rem;
+  }
+
+  .auth-card {
+    padding: 1.8rem 1.3rem 1.4rem;
+  }
+
+  .menu-body,
+  .menu-head,
+  .menu-foot {
+    padding-inline: 1.2rem;
+  }
+
+  .menu-row {
+    font-size: 0.96rem;
+  }
+
+  .search-panel {
+    margin-top: 0;
+    align-self: stretch;
+  }
+}
+
+/* =========================================================
+   Very small (<= 380px)
+   ========================================================= */
+@media (max-width: 380px) {
+  .site-header .icons {
+    gap: 0.75rem;
+  }
+
+  .site-header .icons svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .site-header .wordmark {
+    font-size: 1rem;
+  }
+
+  .occ h3 {
+    font-size: 0.82rem;
+  }
+
+  .bs-slide {
+    flex: 0 0 76%;
+  }
+
+  .c-hero h1 {
+    font-size: 1.65rem;
+  }
+}

@@ -1,0 +1,200 @@
+/* ---------- Global ---------- */
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg);
+  background-image: none;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 400;
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.is-locked {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.site-main {
+  display: block;
+  min-height: 60vh;
+  outline: none;
+}
+
+/* ---------- Containers ---------- */
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--pad);
+}
+
+.wrap--wide {
+  max-width: none;
+}
+
+.hairline {
+  border: none;
+  border-top: 1px solid var(--line);
+  margin: 0;
+}
+
+/* ---------- Typography ---------- */
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 300;
+  line-height: 1.4;
+  letter-spacing: 0.01em;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+p {
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+  font-weight: 300;
+  line-height: 2.1;
+}
+
+strong,
+b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.eyebrow {
+  display: block;
+  font-family: var(--latin);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 0.74rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--mute);
+  direction: ltr;
+  unicode-bidi: isolate;
+  line-height: 1;
+  margin-bottom: 0.7rem;
+}
+
+.lead {
+  max-width: 62ch;
+  font-size: 0.92rem;
+  line-height: 2.2;
+  color: var(--ink-soft);
+}
+
+.ltr {
+  direction: ltr;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  right: 1rem;
+  z-index: 200;
+  padding: 0.7rem 1.2rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 0.8rem;
+  transition: top 0.3s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* ---------- Reveal on scroll ---------- */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 1.1s ease, transform 1.1s var(--ease);
+  will-change: opacity, transform;
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ---------- Page transition ---------- */
+.page {
+  animation: pageIn 0.5s ease both;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes accIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------- Utility ---------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.center {
+  text-align: center;
+}
+
+.section-head {
+  text-align: center;
+  margin-bottom: 3.2rem;
+}
+
+.section-head .eyebrow {
+  text-align: center;
+  margin-bottom: 1rem;
+}
