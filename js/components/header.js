@@ -71,7 +71,7 @@ export function headerHtml() {
           ${icon('bag')}
           <span class="cart-count" data-cart-count hidden>۰</span>
         </button>
-        <a href="/login" data-link aria-label="حساب کاربری">${icon('user')}</a>
+        <a href="/account" data-link aria-label="حساب کاربری">${icon('user')}</a>
       </div>
     </header>`;
 }

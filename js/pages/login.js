@@ -3,6 +3,8 @@
    ========================================================= */
 import { togglePassword, validateMobile, bindFieldClear } from '../components/auth-ui.js';
 import { toast } from '../components/ui.js';
+import { loginUser } from '../services/auth.js';
+import { navigate } from '../router.js';
 
 export const pageName = 'auth';
 
@@ -130,23 +132,13 @@ export function mount() {
       button.disabled = false;
 
       try {
-        localStorage.setItem(
-          'woshe.user.v1',
-          JSON.stringify({ mobile: mobileValue, demo: true, at: Date.now() })
-        );
+        loginUser(mobileValue);
       } catch {
         /* ذخیره‌سازی اختیاری است */
       }
 
-      const card = form.closest('.auth-card');
-      card.innerHTML = `
-        <div class="auth-success">
-          <span class="eyebrow">Signed In</span>
-          <h2>خوش آمدید</h2>
-          <p>ورود نمایشی با شماره <b dir="ltr">${mobileValue}</b> انجام شد. در نسخه واقعی، کد تأیید پیامک می‌شود.</p>
-          <a class="c-link" href="/" data-link>بازگشت به صفحه اصلی</a>
-        </div>`;
       toast('ورود نمایشی انجام شد.');
+      setTimeout(() => navigate('/account'), 600);
     }, 900);
   });
 }

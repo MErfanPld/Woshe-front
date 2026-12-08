@@ -3,6 +3,8 @@
    ========================================================= */
 import { togglePassword, validateMobile, bindFieldClear } from '../components/auth-ui.js';
 import { toast } from '../components/ui.js';
+import { registerUser } from '../services/auth.js';
+import { navigate } from '../router.js';
 
 export const pageName = 'auth';
 
@@ -183,23 +185,13 @@ export function mount() {
       button.disabled = false;
 
       try {
-        localStorage.setItem(
-          'woshe.user.v1',
-          JSON.stringify({ name: nameValue, mobile: mobileValue, demo: true, at: Date.now() })
-        );
+        registerUser({ name: nameValue, mobile: mobileValue });
       } catch {
         /* ذخیره‌سازی اختیاری است */
       }
 
-      const card = form.closest('.auth-card');
-      card.innerHTML = `
-        <div class="auth-success">
-          <span class="eyebrow">Account Ready</span>
-          <h2>ثبت‌نام نمایشی انجام شد</h2>
-          <p>${nameValue} عزیز، حساب نمایشی شما با شماره <b dir="ltr">${mobileValue}</b> ساخته شد. در نسخه واقعی، کد تأیید پیامک می‌شود.</p>
-          <a class="c-link" href="/" data-link>رفتن به فروشگاه</a>
-        </div>`;
       toast('ثبت‌نام نمایشی انجام شد.');
+      setTimeout(() => navigate('/account'), 600);
     }, 1000);
   });
 }

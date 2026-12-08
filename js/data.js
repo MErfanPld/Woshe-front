@@ -650,3 +650,24 @@ export const MENU = [
     ]
   }
 ];
+
+export const COLLECTIONS = [
+  { slug: 'flower-box', fa: 'باکس گل', en: 'Flower Box', image: '/assets/images/banners/cat-flower-box.webp', desc: 'گل‌های تازه در باکس‌های دست‌ساز؛ از مدل‌های کلاسیک تا باکس‌های VIP و کودک.', filter: { collections: ['flower-box'] } },
+  { slug: 'birthday', fa: 'تولد', en: 'Birthday', image: '/assets/images/general/cat-birthday.webp', desc: 'بوکت‌ها، کیک‌ها و بادکنک‌های مناسبت تولد با پالت رنگی شاد.', filter: { collections: ['cakes', 'balloons'] } },
+  { slug: 'wedding', fa: 'عروسی', en: 'Wedding', image: '/assets/images/general/cat-wedding.webp', desc: 'دسته گل عروس، گل ماشین عروس و کیک‌های عروسی با طراحی اختصاصی.', filter: { collections: ['bouquets'] } },
+  { slug: 'ceremonies', fa: 'مراسم و مناسبت‌ها', en: 'Ceremonies', image: '/assets/images/general/cat-wedding.webp', desc: 'گل‌آرایی مراسم، هدیه سازمانی و دیزاین‌های مناسبتی.', filter: { collections: ['bouquets'] } },
+  { slug: 'propose', fa: 'خواستگاری و بله‌برون', en: 'Propose', image: '/assets/images/general/cat-wedding.webp', desc: 'ترکیب‌های رمانتیک و خاص برای خواستگاری و بله‌برون.', filter: { collections: ['vip', 'classic'] } },
+  { slug: 'baby-shower', fa: 'تعیین جنسیت و جشن نوزاد', en: 'Baby Shower', image: '/assets/images/general/cat-boy-girl.webp', desc: 'گل نوزاد و پکیج‌های تعیین جنسیت با پالت رنگی مناسب.', filter: { collections: ['baby-flower'] } },
+  { slug: 'pots', fa: 'گلدان‌ها', en: 'Pots', image: '/assets/images/products/img_2223_2.webp', desc: 'گلدان‌های کوچک و بزرگ با گل‌های تازه و کم‌یاب.', filter: { collections: ['vip'] } },
+  { slug: 'royal', fa: 'وشه رویال', en: 'Woshe Royal', image: '/assets/images/general/woshe-royal.webp', desc: 'کالکشن VIP وشه؛ گل‌های کم‌یاب، بسته‌بندی دست‌ساز و جزئیات تکمیلی.', filter: { collections: ['vip'] } },
+  { slug: 'condolences', fa: 'عرض تسلیت', en: 'Condolences', image: '/assets/images/general/cat-memoriam.webp', desc: 'گل‌های تسلیت با پالت آرام و چیدمان ساده.', filter: { categories: ['condolences'] } },
+  { slug: 'pastries', fa: 'کیک و بادکنک', en: 'Cakes & Balloons', image: '/assets/images/banners/cat-cakes.webp', desc: 'کیک‌ها و بادکنک‌های مناسبتی همراه با گل.', filter: { collections: ['cakes', 'balloons'] } },
+  { slug: 'today', fa: 'محصولات آماده تحویل', en: 'Woshe Today', image: '/assets/images/banners/cat-bouquets.webp', desc: 'محصولات آمادهٔ ارسال در همان روز.', filter: {} }
+];
+
+export const JOURNAL = [
+  { slug: 'woshe-autumn', title: 'Woshe in Autumn', excerpt: 'رنگ‌های پاییزی و پالت گرم در کالکشن فصلی وشه.', image: '/assets/images/general/woshe-autumn.webp', body: 'کالکشن پاییزی وشه با ترکیب گل‌های فصلی و پالت گرم طراحی شده است. انتخاب گل بر اساس میزان بازشدگی و هماهنگی رنگ انجام می‌شود.' },
+  { slug: 'woshe-royal', title: 'Woshe Royal', excerpt: 'گل‌های کم‌یاب و بسته‌بندی دست‌ساز برای مناسبت‌های خاص.', image: '/assets/images/general/woshe-royal.webp', body: 'کالکشن رویال وشه برای مناسبت‌هایی طراحی شده که به ترکیبی متمایز نیاز دارند.' },
+  { slug: 'cacao-roses', title: 'Cacao & Infinity Roses', excerpt: 'رزهای جاودان و شکلات در کنار هم.', image: '/assets/images/general/cacao.webp', body: 'ترکیب رزهای جاودان و کاکائو، هدیه‌ای ماندگار برای مناسبت‌های خاص.' },
+  { slug: 'branches-story', title: 'شعب وشه', excerpt: 'سه شعبه در شمال تهران با شوروم و کالکشن‌های اختصاصی.', image: '/assets/images/branches/zaferanieh.webp', body: 'شعب زعفرانیه، فرمانیه و فرشته با کالکشن‌های اختصاصی و شوروم فعال هستند.' }
+];
