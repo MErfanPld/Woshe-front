@@ -3,7 +3,6 @@
 @import '../styles/global.css';
 @import '../styles/layout.css';
 @import '../styles/components.css';
-@import '../styles/responsive.css';
 @import '../styles/pages/home.css';
 @import '../styles/pages/branches.css';
 @import '../styles/pages/categories.css';
@@ -12,3 +11,5 @@
 @import '../styles/pages/auth.css';
 @import '../styles/pages/account.css';
 @import '../styles/pages/extras.css';
+/* Responsive rules load last so they can override page styles of equal specificity. */
+@import '../styles/responsive.css';

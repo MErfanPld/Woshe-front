@@ -420,6 +420,7 @@
 
 .form-btn {
   width: 100%;
+  text-align: center;
   padding: 0.95rem 1.2rem;
   font-size: 0.84rem;
   letter-spacing: 0.04em;
@@ -584,6 +585,16 @@
 }
 .p-info .p-price:hover .p-val { opacity: 0; transform: translateY(-4px); }
 .p-info .p-price:hover .p-cta { opacity: 1; transform: translate(-50%, 0); }
+
+/* Journal listing: the excerpt wraps instead of forcing a nowrap column width. */
+.p-excerpt {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 300;
+  line-height: 1.9;
+  color: var(--ink-soft);
+}
 
 .p-grid-wrap {
   max-width: none;

@@ -1,5 +1,5 @@
 'use client';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useCartStore } from '@/stores/cartStore';
@@ -14,8 +14,13 @@ export default function Header() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState('');
   const [openSub, setOpenSub] = useState<number | null>(null);
+  const searchInput = useRef<HTMLInputElement>(null);
   const pathname = usePathname();
   const router = useRouter();
+  // Several menu entries share an href; highlight only the first match.
+  const activeIndex = MENU.findIndex((item: any) =>
+    pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'))
+  );
 
   useEffect(() => {
     const bar = document.getElementById('site-bar');
@@ -27,6 +32,12 @@ export default function Header() {
   }, []);
 
   useEffect(() => { setMenuOpen(false); setSearchOpen(false); }, [pathname]);
+
+  useEffect(() => {
+    if (!searchOpen) return;
+    const id = window.setTimeout(() => searchInput.current?.focus(), 60);
+    return () => window.clearTimeout(id);
+  }, [searchOpen]);
 
   useEffect(() => {
     document.documentElement.classList.toggle('wm-lock', menuOpen);
@@ -60,7 +71,7 @@ export default function Header() {
           <ul className="dnav-list">
             {MENU.map((item: any, i: number) => {
               const hasSub = Boolean(item.children?.length || item.columns?.length);
-              const active = pathname === item.href || (item.href !== '/' && pathname.startsWith(item.href + '/'));
+              const active = i === activeIndex;
               if (!hasSub) {
                 return (
                   <li className="dnav-item" key={i}>
@@ -124,14 +135,16 @@ export default function Header() {
           <form className="npss-form" role="search" onSubmit={submitSearch}>
             <button className="npss-go" type="submit" aria-label="جستجو"><Icon name="search" /></button>
             <input
+              key={searchOpen ? 'search-on' : 'search-off'}
               className="npss-input"
               type="search"
               name="q"
               placeholder="جستجو…"
               autoComplete="off"
               value={query}
-              onChange={(e) => setQuery(e.target.value)}
               autoFocus={searchOpen}
+              onChange={(e) => setQuery(e.target.value)}
+              ref={searchInput}
             />
             <button className="npss-x" type="button" aria-label="بستن جستجو" onClick={() => setSearchOpen(false)}>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" /></svg>
@@ -153,7 +166,11 @@ export default function Header() {
       {/* ---------------- Mobile menu ---------------- */}
       <div className={`wm-m${menuOpen ? ' is-open' : ''}`} id="wm-m" role="dialog" aria-modal="true" aria-label="منوی اصلی" aria-hidden={!menuOpen}>
         <div className="wm-m-bar">
-          <button className="wm-m-close" type="button" aria-label="بستن منو" onClick={() => setMenuOpen(false)}></button>
+          <button className="wm-m-close" type="button" aria-label="بستن منو" onClick={() => setMenuOpen(false)}>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
+            </svg>
+          </button>
         </div>
         <div className="wm-m-body">
           <ul className="wm-m-list wm-m-d1">
@@ -173,7 +190,9 @@ export default function Header() {
                   <div className="wm-m-row">
                     <Link className="wm-m-link" href={item.href}>{label}</Link>
                     <button type="button" className="wm-m-toggle" aria-expanded={open} aria-label={item.label} onClick={() => setOpenSub(open ? null : idx)}>
-                      <i className="wm-chev"></i>
+                      <svg className="wm-chev" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
                     </button>
                   </div>
                   <div className={`wm-m-sub${open ? ' is-open' : ''}`}>

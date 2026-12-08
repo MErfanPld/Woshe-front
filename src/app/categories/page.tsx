@@ -27,7 +27,11 @@ export default function CategoriesPage() {
                 <h2>{cat.fa}</h2>
                 <p>{cat.desc}</p>
               </div>
-              <span className="cr-arrow" aria-hidden="true">←</span>
+              <span className="cr-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false">
+                  <path d="M19 12H5m6-6l-6 6 6 6" fill="none" stroke="currentColor" strokeWidth="1.1" strokeLinecap="round" strokeLinejoin="round" />
+                </svg>
+              </span>
             </Link>
           ))}
         </div>

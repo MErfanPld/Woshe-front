@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import HeroVideo from '@/components/HeroVideo';
+import Icon from '@/components/ui/Icon';
 import { BENTO, OCCASIONS, PRODUCTS, BRANCHES, INSTA } from '@/data/data';
 
 export default function HomePage() {
@@ -68,7 +69,7 @@ export default function HomePage() {
           {OCCASIONS.map((occ: any) => (
             <Link key={occ.key} href={occ.href} className={`occ occ-${occ.key}`}>
               <div className="blur-bg"></div>
-              <div className="mark">{occ.icon}</div>
+              <div className="mark"><Icon name={occ.icon} /></div>
               <h3>{occ.fa}</h3>
               <p>{occ.en}</p>
             </Link>

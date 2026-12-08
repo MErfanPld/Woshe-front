@@ -7,19 +7,26 @@ function Content() {
   const sp = useSearchParams();
   const id = sp.get('id');
   return (
-    <div className="wrap" style={{ paddingTop: '7rem', paddingBottom: '6rem', textAlign: 'center' }}>
-      <h1>سفارش ثبت شد</h1>
-      <p>شماره سفارش: {id}</p>
-      <Link href="/account/orders" className="c-link">مشاهده سفارش‌ها</Link>
-      <br />
-      <Link href="/" className="c-link">بازگشت به فروشگاه</Link>
-    </div>
+    <section className="wrap cart-wrap">
+      <div className="cart-head">
+        <span className="eyebrow">Thank You</span>
+        <h1>سفارش ثبت شد</h1>
+      </div>
+      <div className="cart-empty">
+        <p>شماره سفارش شما: <b dir="ltr">{id || '—'}</b></p>
+        <p>کارشناسان وشه برای هماهنگی نهایی با شما تماس می‌گیرند. این سفارش نمایشی است و پرداختی انجام نشده است.</p>
+        <div className="order-actions">
+          <Link className="c-link" href="/account/orders">مشاهده سفارش‌ها</Link>
+          <Link className="c-link" href="/">بازگشت به فروشگاه</Link>
+        </div>
+      </div>
+    </section>
   );
 }
 
 export default function OrderSuccess() {
   return (
-    <Suspense fallback={<div>...</div>}>
+    <Suspense fallback={<div className="wrap cart-wrap" />}>
       <Content />
     </Suspense>
   );

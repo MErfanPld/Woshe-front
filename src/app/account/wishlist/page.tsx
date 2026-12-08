@@ -1,32 +1,40 @@
 'use client';
-import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
+import { useState } from 'react';
 import Link from 'next/link';
 import AccountLayout from '@/components/account/AccountLayout';
-import { useAuthStore } from '@/stores/authStore';
+import { useRequireAuth } from '@/lib/useRequireAuth';
 import { useWishlistStore } from '@/stores/wishlistStore';
 import { useCartStore } from '@/stores/cartStore';
 import { PRODUCTS } from '@/data/data';
 
 export default function WishlistPage() {
-  const router = useRouter();
-  const user = useAuthStore((s) => s.user);
+  const { ready } = useRequireAuth();
   const { slugs, remove } = useWishlistStore();
   const add = useCartStore((s) => s.add);
-  const items = slugs.map((s) => PRODUCTS.find((p: any) => p.slug === s)).filter(Boolean);
-  useEffect(() => { if (!user) router.push('/login'); }, [user, router]);
-  if (!user) return null;
+  const [note, setNote] = useState('');
+  const items = slugs.map((s) => PRODUCTS.find((p: any) => p.slug === s)).filter(Boolean) as any[];
+  if (!ready) return null;
+
   return (
     <AccountLayout>
       <h1>علاقه‌مندی‌ها</h1>
-      {items.length === 0 ? <p className="acc-empty">علاقه‌مندی‌ای ثبت نشده است.</p> : (
+      <div className={`form-msg${note ? ' is-success' : ''}`} aria-live="polite">{note}</div>
+      {items.length === 0 ? (
+        <p className="acc-empty">علاقه‌مندی‌ای ثبت نشده است. <Link className="acc-link" href="/bouquets">مشاهده محصولات</Link></p>
+      ) : (
         <div className="p-grid">
-          {items.map((p: any) => (
+          {items.map((p) => (
             <div key={p.slug} className="p-card">
-              <Link href={`/product/${p.slug}`}><div className="p-media"><img src={p.image} alt={p.name} /></div><span className="p-name">{p.name}</span></Link>
-              <div style={{ display: 'flex', gap: '0.5rem', marginTop: '0.5rem' }}>
-                <button onClick={() => { add(p.slug, 1); alert('اضافه شد'); }}>افزودن به سبد</button>
-                <button onClick={() => remove(p.slug)}>حذف</button>
+              <Link href={`/product/${p.slug}`}>
+                <div className="p-media">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={p.image} alt={p.name} loading="lazy" />
+                </div>
+                <span className="p-name">{p.name}</span>
+              </Link>
+              <div className="acc-wish-actions">
+                <button type="button" onClick={() => { add(p.slug, 1); setNote(`«${p.name}» به سبد خرید اضافه شد.`); }}>افزودن به سبد</button>
+                <button type="button" onClick={() => { remove(p.slug); setNote(''); }}>حذف</button>
               </div>
             </div>
           ))}

@@ -1,24 +1,26 @@
 'use client';
-import { useEffect } from 'react';
-import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import AccountLayout from '@/components/account/AccountLayout';
-import { useAuthStore } from '@/stores/authStore';
-import { useOrderStore } from '@/stores/orderStore';
+import { useRequireAuth } from '@/lib/useRequireAuth';
+import { useOrderStore, ORDER_STATUSES } from '@/stores/orderStore';
 
 export default function AccountDashboard() {
-  const router = useRouter();
-  const user = useAuthStore((s) => s.user);
+  const { user, ready } = useRequireAuth();
   const orders = useOrderStore((s) => s.orders);
-  useEffect(() => { if (!user) router.push('/login'); }, [user, router]);
-  if (!user) return null;
+  if (!ready) return null;
+
+  const last = orders[0];
   return (
     <AccountLayout>
       <h1>داشبورد</h1>
-      <p>خوش آمدید {user.name}</p>
+      <p className="acc-welcome">خوش آمدید {user?.name}</p>
       <div className="acc-cards">
         <div className="acc-card"><span>تعداد سفارش‌ها</span><b>{orders.length}</b></div>
-        <div className="acc-card"><span>آخرین سفارش</span><b>{orders[0]?.id || '-'}</b></div>
+        <div className="acc-card"><span>آخرین سفارش</span><b dir="ltr">{last?.id || '—'}</b></div>
+        <div className="acc-card">
+          <span>وضعیت آخرین سفارش</span>
+          <b>{last ? ORDER_STATUSES.find((s) => s.key === last.status)?.label || last.status : '—'}</b>
+        </div>
       </div>
       <div className="acc-quick">
         <Link href="/account/orders">سفارش‌ها</Link>

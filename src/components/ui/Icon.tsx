@@ -21,12 +21,56 @@ const ICONS: Record<string, { viewBox: string; d: string }> = {
   },
 };
 
+/* Line icons used inside content blocks (stroke, not fill). */
+const STROKE: Record<string, { viewBox: string; d: string }> = {
+  heart: {
+    viewBox: '0 0 24 24',
+    d: 'M12 20.3S4.8 15.9 4.8 10.6a3.9 3.9 0 0 1 7.2-2.2 3.9 3.9 0 0 1 7.2 2.2c0 5.3-7.2 9.7-7.2 9.7z',
+  },
+  cake: {
+    viewBox: '0 0 24 24',
+    d: 'M3.5 20.5h17v-7h-17v7zM3.5 13.5c1.5 0 1.9 1.4 3.4 1.4s1.9-1.4 3.4-1.4 1.9 1.4 3.4 1.4 1.9-1.4 3.4-1.4 1.9 1.4 3.4 1.4M12 3v3.4M12 6.4a1.3 1.3 0 1 0 0-2.6 1.3 1.3 0 0 0 0 2.6z',
+  },
+  candle: {
+    viewBox: '0 0 24 24',
+    d: 'M12 2.6c1.7 1.9 2.6 3.2 2.6 4.4a2.6 2.6 0 0 1-5.2 0c0-1.2.9-2.5 2.6-4.4zM5 21.4h14v-9.5H5v9.5zM8.4 11.9V8.6M12 11.9V8.6M15.6 11.9V8.6',
+  },
+  baby: {
+    viewBox: '0 0 24 24',
+    d: 'M12 21.2a6 6 0 0 0 6-6v-1.2H6v1.2a6 6 0 0 0 6 6zM9.4 5.6A3.4 3.4 0 0 1 12.6 2.2M9.2 13.6h.02M14.8 13.6h.02M9.6 16.6c1.4 1.2 3.4 1.2 4.8 0',
+  },
+  eye: {
+    viewBox: '0 0 24 24',
+    d: 'M2.2 12S5.8 5.6 12 5.6 21.8 12 21.8 12 18.2 18.4 12 18.4 2.2 12 2.2 12zM12 9.2a2.8 2.8 0 1 0 0 5.6 2.8 2.8 0 0 0 0-5.6z',
+  },
+  'eye-off': {
+    viewBox: '0 0 24 24',
+    d: 'M3 3l18 18M10.6 5.9A9.7 9.7 0 0 1 12 5.6c6.2 0 9.8 6.4 9.8 6.4a17 17 0 0 1-3.3 4M6.1 7.9A17 17 0 0 0 2.2 12S5.8 18.4 12 18.4a9.5 9.5 0 0 0 3.6-.7M9.9 10.2a2.9 2.9 0 0 0 4 4',
+  },
+};
+
 export default function Icon({ name, className }: { name: string; className?: string }) {
-  const icon = ICONS[name];
-  if (!icon) return null;
+  const filled = ICONS[name];
+  if (filled) {
+    return (
+      <svg viewBox={filled.viewBox} aria-hidden="true" focusable="false" className={className}>
+        <path fill="currentColor" stroke="none" d={filled.d} />
+      </svg>
+    );
+  }
+
+  const stroke = STROKE[name];
+  if (!stroke) return null;
   return (
-    <svg viewBox={icon.viewBox} aria-hidden="true" className={className}>
-      <path fill="currentColor" stroke="none" d={icon.d} />
+    <svg viewBox={stroke.viewBox} aria-hidden="true" focusable="false" className={className}>
+      <path
+        d={stroke.d}
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
     </svg>
   );
 }

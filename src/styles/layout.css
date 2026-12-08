@@ -8,14 +8,26 @@
 }
 
 .site-header .bar {
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  column-gap: 1.5rem;
   padding: 1.5rem var(--pad);
   color: var(--header-ink);
   position: relative;
   transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.site-header .icons {
+  grid-column: 1;
+  grid-row: 1;
+  justify-self: start;
+}
+
+.site-header .wordmark {
+  grid-column: 3;
+  grid-row: 1;
+  justify-self: end;
 }
 
 .site-header .bar::before {
@@ -765,13 +777,12 @@
 @media (min-width: 821px) {
   .dnav {
     display: block;
-    position: absolute;
-    left: 50%;
-    top: 50%;
-    transform: translate(-50%, -50%);
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    min-width: 0;
     white-space: nowrap;
     font-size: .74rem;
-    z-index: 2;
   }
 
   .dnav-list {
@@ -804,9 +815,10 @@
   .dnav-dd {
     position: absolute;
     top: 100%;
-    left: 50%;
-    transform: translate(-50%, -8px);
+    inset-inline-end: 0;
+    transform: translateY(-8px);
     min-width: 13rem;
+    max-width: min(22rem, calc(100vw - 2rem));
     background: rgba(249, 245, 238, .92);
     -webkit-backdrop-filter: blur(18px) saturate(1.1);
     backdrop-filter: blur(18px) saturate(1.1);
@@ -828,7 +840,7 @@
   .dnav-item:focus-within .dnav-dd {
     opacity: 1;
     visibility: visible;
-    transform: translate(-50%, 0);
+    transform: translateY(0);
     transition: opacity .35s ease, transform .35s ease, visibility 0s;
   }
 
@@ -876,10 +888,12 @@
   }
 
   .dnav-mega-inner {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.2rem 3rem;
-    justify-content: flex-start;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 2rem 3rem;
+    text-align: start;
   }
 
   .dnav-mega-col {
@@ -1067,6 +1081,7 @@ html.npss-lock body {
     top: 0;
     z-index: -1;
     max-height: 100vh;
+    max-height: 100dvh;
     overflow-y: auto;
     padding: 6.2rem 6vw 3.4rem;
     background: var(--wm-glass);
@@ -1084,12 +1099,18 @@ html.npss-lock body {
   }
 
   .dnav-mega-inner {
-    justify-content: center;
-    gap: 2.4rem 6rem;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 2.4rem 3rem;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    text-align: start;
   }
 
   .dnav-mega-col {
-    min-width: 9rem;
+    min-width: 0;
     padding-inline-start: 2rem;
     border-inline-start: 1px solid var(--wm-line);
   }
@@ -1174,20 +1195,10 @@ html.npss-lock body {
   transition: background-color 0.3s ease, transform 0.5s ease;
 }
 
-.wm-m-close::before,
-.wm-m-close::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 18px;
-  height: 1px;
-  background: currentColor;
-  transform: translate(-50%, -50%) rotate(45deg);
-}
-
-.wm-m-close::after {
-  transform: translate(-50%, -50%) rotate(-45deg);
+.wm-m-close svg {
+  width: 21px;
+  height: 21px;
+  display: block;
 }
 
 .wm-m.is-open .wm-m-close { transform: rotate(90deg); }
@@ -1198,9 +1209,15 @@ html.npss-lock body {
   display: flex;
   flex-direction: column;
   overflow-y: auto;
+  scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
   overscroll-behavior: contain;
   padding: 0.6rem 8vw calc(2rem + env(safe-area-inset-bottom, 0px));
+}
+
+.wm-m-body::-webkit-scrollbar {
+  width: 0;
+  height: 0;
 }
 
 .wm-m-list {
@@ -1260,17 +1277,14 @@ html.npss-lock body {
 
 .wm-chev {
   display: block;
-  width: 9px;
-  height: 9px;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
-  transform: rotate(45deg) translate(-2px, -2px);
+  width: 14px;
+  height: 14px;
   transition: transform 0.4s ease;
 }
 
 [aria-expanded="true"] > .wm-chev,
 [aria-expanded="true"] .wm-chev {
-  transform: rotate(-135deg) translate(-2px, -2px);
+  transform: rotate(180deg);
 }
 
 html[dir="rtl"] .wm-m-link[dir="ltr"] { text-align: right; }
@@ -1474,7 +1488,19 @@ html[dir="rtl"] .wm-m-link[dir="ltr"] { text-align: right; }
 }
 
 .dnav-link.is-active { color: var(--wm-gold); }
-.theme-light .dnav { font-size: 0.84rem; }
+.theme-light .dnav { font-size: 0.8rem; }
+
+/* The reference header lets the nav collide with the icons under ~1140px.
+   Show the full-screen menu instead so nothing overlaps. */
+@media (min-width: 821px) and (max-width: 1140px) {
+  .dnav { display: none; }
+  .site-header .menu-toggle { display: inline-flex !important; }
+}
+
+@media (min-width: 1141px) and (max-width: 1240px) {
+  .dnav-list { gap: 1rem; }
+  .dnav { font-size: 0.76rem; }
+}
 
 /* ---------- light template: menu surfaces ---------- */
 .theme-light .dnav-dd,

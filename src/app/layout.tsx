@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import PWARegister from '@/components/PWARegister';
+import RevealObserver from '@/components/RevealObserver';
 import ThemeSetter from '@/components/ThemeSetter';
 
 const vazir = Vazirmatn({ subsets: ['arabic'], variable: '--font-vazir', display: 'swap' });
@@ -20,6 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="fa" dir="rtl" className={`${vazir.variable} ${maven.variable}`}>
       <body className="theme-light">
         <ThemeSetter />
+        <RevealObserver />
         <PWARegister />
         <div className="site-header" id="site-header"><Header /></div>
         <main id="app" className="site-main">{children}</main>

@@ -1,11 +1,3 @@
-@font-face {
-  font-family: "Anjoman";
-  font-weight: 300 500;
-  font-style: normal;
-  font-display: swap;
-  src: url("/assets/fonts/Anjoman-Regular.woff2") format("woff2");
-}
-
 /* ---------- Design tokens (استخراج‌شده از CSS نسخه اصلی) ---------- */
 :root {
   --wine: #6e2430;
@@ -14,9 +6,11 @@
   --gold-line: rgba(201, 164, 116, 0.18);
   --gold-line-strong: rgba(201, 164, 116, 0.7);
 
-  --serif: "Anjoman", "Vazirmatn", sans-serif;
-  --sans: "Anjoman", "Vazirmatn", sans-serif;
-  --latin: "Maven Pro", sans-serif;
+  /* next/font exposes the families as CSS variables; use them directly
+     so the Persian text never falls back to an unavailable family. */
+  --serif: var(--font-vazir), "Vazirmatn", sans-serif;
+  --sans: var(--font-vazir), "Vazirmatn", sans-serif;
+  --latin: var(--font-maven), "Maven Pro", sans-serif;
 
   --header-h: 4.4rem;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);

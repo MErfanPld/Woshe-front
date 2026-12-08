@@ -7,22 +7,74 @@ body[data-page="auth"] #site-footer {
 }
 
 body[data-page="auth"] .auth-page {
-  padding-top: 4rem;
+  padding-top: 3.5rem;
 }
 .auth-page {
+  position: relative;
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 8rem 6vw 4rem;
+  padding: 3.5rem 6vw;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(180deg, #e6dac8 0%, #efe6d8 35%, #f6f0e6 70%, #faf6ef 100%);
+}
+
+.auth-page::before,
+.auth-page::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.auth-page::before {
+  width: 60vmax;
+  height: 60vmax;
+  top: -22vmax;
+  right: -16vmax;
+  background: radial-gradient(circle, rgba(255, 252, 246, 0.85), transparent 70%);
+}
+
+.auth-page::after {
+  width: 50vmax;
+  height: 50vmax;
+  bottom: -24vmax;
+  left: -18vmax;
+  background: radial-gradient(circle, rgba(226, 205, 178, 0.55), transparent 70%);
+}
+
+.auth-box {
+  width: 100%;
+  max-width: 27rem;
 }
 
 .auth-card {
-  width: min(26rem, 100%);
-  background: #fffdf9;
-  border: 1px solid var(--line);
-  padding: 2.4rem 2rem 2rem;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.55);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 22px 60px rgba(90, 74, 56, 0.08);
+  padding: 2rem 2rem 1.6rem;
   position: relative;
+}
+
+.auth-card .field {
+  margin-bottom: 0.5rem;
+}
+
+.auth-card .field input {
+  background: rgba(255, 255, 255, 0.55);
+  padding: 0.9rem 0.9rem;
+}
+
+.auth-card .form-btn {
+  margin-top: 0.8rem;
 }
 
 .auth-logo {

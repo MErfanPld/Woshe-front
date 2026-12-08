@@ -1,8 +1,105 @@
+.cart-wrap {
+  padding-top: 8rem;
+  padding-bottom: 6rem;
+}
+
+.cart-head {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.cart-head .eyebrow {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.cart-empty {
+  text-align: center;
+  padding: 2rem 0 4rem;
+}
+
+.cart-empty p {
+  margin-bottom: 1.2rem;
+}
+
+.order-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 .cart-page {
   display: grid;
   grid-template-columns: 1fr 20rem;
   gap: 2rem;
   align-items: start;
+}
+
+.cart-thumb img {
+  width: 5.4rem;
+  height: 6.6rem;
+  object-fit: cover;
+  display: block;
+}
+
+.cart-page .cart-item {
+  border-color: var(--line);
+}
+
+.cart-page .cart-item .ci-name {
+  color: var(--ink);
+}
+
+.cart-page .cart-item .ci-price {
+  color: var(--ink-soft);
+  display: block;
+}
+
+.cart-page .qty button {
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.cart-page .qty button svg {
+  width: 13px;
+  height: 13px;
+}
+
+.cart-page .ci-remove {
+  color: var(--mute);
+}
+
+.cart-page .ci-remove:hover {
+  color: var(--ink);
+}
+
+.cart-page-foot .form-btn {
+  display: block;
+  text-align: center;
+  color: #f7f1e7;
+}
+
+.cart-page-foot .form-btn.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.cart-page-foot .cart-total,
+.cart-page-foot .cart-total b {
+  color: var(--ink);
+}
+
+.cart-continue {
+  display: block;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--mute);
+}
+
+.cart-continue:hover {
+  color: var(--ink);
 }
 
 .cart-page-foot {
@@ -29,10 +126,30 @@
   padding: 1.6rem;
 }
 
+.checkout-section {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
 .checkout-section h2 {
   font-size: 0.95rem;
   font-weight: 500;
-  margin-bottom: 1rem;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.checkout-section .field select {
+  width: 100%;
+  padding: 0.85rem 0.9rem;
+  font: inherit;
+  font-size: 0.86rem;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  background: transparent;
 }
 
 .checkout-items {

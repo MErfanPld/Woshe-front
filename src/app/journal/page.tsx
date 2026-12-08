@@ -17,7 +17,7 @@ export default function JournalPage() {
             <Link key={j.slug} href={`/journal/${j.slug}`} className="p-card reveal">
               <div className="p-media"><img src={j.image} alt={j.title} loading="lazy" /></div>
               <span className="p-name">{j.title}</span>
-              <span className="p-meta"><span className="p-price" style={{ fontSize: '.78rem' }}>{j.excerpt}</span></span>
+              <span className="p-excerpt">{j.excerpt}</span>
             </Link>
           ))}
         </div>
