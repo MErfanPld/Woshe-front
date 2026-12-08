@@ -750,3 +750,180 @@
     transform: translateY(6px);
   }
 }
+
+/* =========================================================
+   Desktop horizontal navigation (hidden on mobile)
+   ========================================================= */
+.dnav {
+  display: none;
+}
+
+.site-header .menu-toggle {
+  display: inline-flex;
+}
+
+@media (min-width: 821px) {
+  .dnav {
+    display: block;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    white-space: nowrap;
+    font-size: .74rem;
+    z-index: 2;
+  }
+
+  .dnav-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+  }
+
+  .dnav-item {
+    position: relative;
+  }
+
+  .dnav-link {
+    display: block;
+    padding: 1.2rem 0;
+    color: inherit;
+    opacity: .9;
+    cursor: pointer;
+    transition: opacity .3s ease;
+    font-family: var(--sans);
+  }
+
+  .dnav-link:hover {
+    opacity: .55;
+  }
+
+  .dnav-dd {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -8px);
+    min-width: 13rem;
+    background: rgba(249, 245, 238, .92);
+    -webkit-backdrop-filter: blur(18px) saturate(1.1);
+    backdrop-filter: blur(18px) saturate(1.1);
+    border: 1px solid var(--line);
+    padding: .8rem 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .35s ease, transform .35s ease, visibility 0s linear .35s;
+    list-style: none;
+    z-index: 50;
+  }
+
+  .theme-dark .dnav-dd {
+    background: rgba(27, 19, 13, .94);
+    border-color: rgba(201, 164, 116, .18);
+  }
+
+  .dnav-item:hover .dnav-dd,
+  .dnav-item:focus-within .dnav-dd {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition: opacity .35s ease, transform .35s ease, visibility 0s;
+  }
+
+  .dnav-dd a {
+    display: block;
+    padding: .45rem 1.2rem;
+    font-size: .82rem;
+    color: var(--ink-soft);
+    transition: color .3s ease, padding-inline-start .3s ease;
+  }
+
+  .dnav-dd a:hover {
+    color: var(--ink);
+    padding-inline-start: 1.5rem;
+  }
+
+  .dnav-mega {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translate(-50%, -6px);
+    min-width: 32rem;
+    background: rgba(249, 245, 238, .92);
+    -webkit-backdrop-filter: blur(18px) saturate(1.1);
+    backdrop-filter: blur(18px) saturate(1.1);
+    border: 1px solid var(--line);
+    padding: 1.4rem 1.6rem;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .4s ease, transform .4s ease, visibility 0s linear .4s;
+    z-index: 50;
+  }
+
+  .theme-dark .dnav-mega {
+    background: rgba(27, 19, 13, .94);
+    border-color: rgba(201, 164, 116, .18);
+  }
+
+  .dnav-item:hover .dnav-mega,
+  .dnav-item:focus-within .dnav-mega {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, 0);
+    transition: opacity .4s ease, transform .4s ease, visibility 0s;
+  }
+
+  .dnav-mega-inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem 3rem;
+    justify-content: flex-start;
+  }
+
+  .dnav-mega-col {
+    min-width: 9rem;
+    padding-inline-start: 1.2rem;
+    border-inline-start: 1px solid var(--line);
+  }
+
+  .dnav-mega-col:first-child {
+    border: 0;
+    padding: 0;
+  }
+
+  .dnav-mega-h {
+    display: block;
+    margin-bottom: .8rem;
+    font-weight: 500;
+    font-size: .86rem;
+    color: var(--ink);
+  }
+
+  .dnav-mega-h::after {
+    content: "";
+    display: block;
+    width: 14px;
+    height: 1px;
+    margin-top: .4rem;
+    background: var(--gold-line-strong, var(--line));
+  }
+
+  .dnav-mega-link {
+    display: block;
+    margin-bottom: .45rem;
+    font-size: .8rem;
+    color: var(--ink-soft);
+    transition: color .3s ease, transform .3s ease;
+  }
+
+  .dnav-mega-link:hover {
+    color: var(--ink);
+    transform: translateX(-3px);
+  }
+
+  .site-header .menu-toggle {
+    display: none !important;
+  }
+}
