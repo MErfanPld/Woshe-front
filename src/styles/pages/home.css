@@ -130,11 +130,11 @@
 
 .cat-head {
   text-align: center;
-  margin-bottom: 3.2rem;
+  margin-bottom: 3.6rem;
 }
 
 .cat-head .eyebrow {
-  font-size: 0.82rem;
+  font-size: 1.1rem;
   letter-spacing: 0.28em;
   color: var(--ink);
   font-style: normal;

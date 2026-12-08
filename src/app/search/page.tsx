@@ -3,6 +3,7 @@ import { Suspense } from 'react';
 import { useSearchParams } from 'next/navigation';
 import Link from 'next/link';
 import { PRODUCTS, CATEGORIES } from '@/data/data';
+import ProductCard from '@/components/ui/ProductCard';
 
 function Content() {
   const sp = useSearchParams();
@@ -19,7 +20,7 @@ function Content() {
         {cats.map((c: any) => <Link key={c.slug} href={`/categories/${c.slug}`} className="p-card"><div className="p-media"><img src={c.image} alt={c.fa} /></div><span className="p-name">{c.fa}</span></Link>)}
       </div>
       <div className="p-grid" style={{ marginTop: '1rem' }}>
-        {prods.map((p: any) => <Link key={p.slug} href={`/product/${p.slug}`} className="p-card"><div className="p-media"><img src={p.image} alt={p.name} /></div><span className="p-name">{p.name}</span><span className="p-price">{new Intl.NumberFormat('fa-IR').format(p.price)}</span></Link>)}
+        {prods.map((p: any) => <ProductCard key={p.slug} p={p} />)}
       </div>
     </div>
   );

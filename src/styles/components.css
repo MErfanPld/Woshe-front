@@ -534,3 +534,72 @@
   max-width: 40ch;
   margin-bottom: 1.4rem;
 }
+
+/* ---------- Product card — woshe.co listing markup ---------- */
+.p-media { aspect-ratio: 3 / 4.4; margin-bottom: 1.1rem; }
+.p-info { text-align: left; }
+.p-info h3 {
+  font-family: var(--latin);
+  font-weight: 400;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  margin-bottom: 0.25rem;
+  line-height: 1.5;
+  text-align: center;
+}
+.p-sku {
+  display: block;
+  font-family: var(--latin);
+  font-size: 0.66rem;
+  letter-spacing: 0.06em;
+  color: var(--mute);
+  margin-bottom: 0.6rem;
+  text-align: center;
+}
+.p-info .p-price {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  font-family: var(--sans);
+  font-weight: 400;
+  font-size: 0.84rem;
+  color: var(--ink);
+  letter-spacing: 0.03em;
+  text-align: center;
+}
+.p-info .p-price small { font-size: 0.6rem; color: var(--mute); }
+.p-info .p-val,
+.p-info .p-cta { display: inline-block; transition: opacity 0.45s ease, transform 0.45s ease; }
+.p-info .p-cta {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, 4px);
+  white-space: nowrap;
+  opacity: 0;
+  font-size: 0.8rem;
+  border-bottom: 1px solid rgba(90, 74, 56, 0.45);
+  padding-bottom: 2px;
+}
+.p-info .p-price:hover .p-val { opacity: 0; transform: translateY(-4px); }
+.p-info .p-price:hover .p-cta { opacity: 1; transform: translate(-50%, 0); }
+
+.p-grid-wrap {
+  max-width: none;
+  padding-left: 5vw;
+  padding-right: 5vw;
+}
+.p-grid-wrap .p-grid {
+  grid-template-columns: repeat(5, 1fr);
+  column-gap: 2.4vw;
+  row-gap: 5rem;
+}
+@media (max-width: 1100px) {
+  .p-grid-wrap .p-grid { grid-template-columns: repeat(3, 1fr); column-gap: 1.4rem; row-gap: 4rem; }
+}
+@media (max-width: 700px) {
+  .p-grid-wrap .p-grid { grid-template-columns: repeat(2, 1fr); column-gap: 0.9rem; row-gap: 2.6rem; }
+  .p-grid-wrap { padding-left: var(--pad); padding-right: var(--pad); }
+  .p-info h3 { font-size: 0.82rem; }
+}

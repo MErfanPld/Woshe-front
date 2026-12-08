@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+<html lang="fa-ir" dir="rtl">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+	<meta name="theme-color" content="#1a494d">
+	<meta name="generator" content="Joomla! - Open Source Content Management">
+	<title>خطا: 404</title>
+	<link href="/" rel="icon" sizes="48x48">
+	<link href="/templates/netparsi/favicon.ico" rel="icon" type="image/vnd.microsoft.icon">
+
+	<link href="/media/mod_netparsisearch/css/search.css" rel="stylesheet">
+	<link href="/media/mod_netparsiuser/css/panel.css" rel="stylesheet">
+	<link href="/media/mod_menu/css/mod-menu.min.css?a45ede" rel="stylesheet">
+	<link href="/media/vendor/joomla-custom-elements/css/joomla-alert.min.css?0.4.1" rel="stylesheet">
+	<link href="/media/com_hikashop/css/notify-metro.css?v=6522607300147" rel="stylesheet">
+
+	<script src="/media/vendor/jquery/js/jquery.min.js?3.7.1"></script>
+	<script src="/media/vendor/jquery/js/jquery-noconflict.min.js?3.7.1"></script>
+	<script src="/media/mod_netparsisearch/js/search.js" defer></script>
+	<script src="/media/mod_netparsiuser/js/panel.js" defer></script>
+	<script type="application/json" class="joomla-script-options new">{"joomla.jtext":{"ERROR":"خطا","MESSAGE":"پیام","NOTICE":"توجه","WARNING":"هشدار","SUCCESS":"موفق","JCLOSE":"بستن","JOK":"تایید","JOPEN":"باز"},"system.paths":{"root":"","rootFull":"https:\/\/woshe.co\/","base":"","baseFull":"https:\/\/woshe.co\/"}}</script>
+	<script src="/media/system/js/core.min.js?a3d8f8"></script>
+	<script src="/media/mod_menu/js/menu.min.js?5a565f" type="module"></script>
+	<script src="/media/system/js/messages.min.js?9a4811" type="module"></script>
+	<script src="/media/com_hikashop/js/notify.min.js?v=6522607300147"></script>
+	<script src="/plugins/hikashop/cartnotify/media/notify.js"></script>
+	<script>
+jQuery.notify.defaults({"arrowShow":false,"globalPosition":"top right","elementPosition":"top right","clickToHide":true,"autoHideDelay":5000,"autoHide":true});
+window.cartNotifyParams = {"reference":"global","img_url":"\/media\/com_hikashop\/images\/icons\/icon-32-newproduct.png","redirect_url":"","redirect_delay":4000,"hide_delay":5000,"title":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u06a9\u0627\u0631\u062a \u062e\u0631\u06cc\u062f \u0627\u0636\u0627\u0641\u0647 \u0634\u062f","text":"\u06a9\u0627\u0644\u0627 \u0628\u0627 \u0645\u0648\u0641\u0642\u06cc\u062a \u0628\u0647 \u0633\u0628\u062f \u062e\u0631\u06cc\u062f \u0627\u0636\u0627\u0641\u0647 \u0634\u062f.","wishlist_title":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u0644\u06cc\u0633\u062a \u0639\u0644\u0627\u0642\u0647 \u0645\u0646\u062f\u06cc \u0627\u0636\u0627\u0641\u0647 \u0634\u062f","wishlist_text":"\u06a9\u0627\u0644\u0627 \u0628\u0627 \u0645\u0648\u0641\u0642\u06cc\u062a \u0628\u0647 \u0639\u0644\u0627\u0642\u0647\u200c\u0645\u0646\u062f\u06cc\u200c\u0647\u0627 \u0627\u0636\u0627\u0641\u0647 \u0634\u062f.","list_title":"\u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0628\u0647 \u06a9\u0627\u0631\u062a \u0627\u0636\u0627\u0641\u0647 \u0634\u062f","list_text":"\u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0628\u0627 \u0645\u0648\u0641\u0642\u06cc\u062a \u0628\u0647 \u06a9\u0627\u0631\u062a \u062e\u0631\u06cc\u062f \u0627\u0636\u0627\u0641\u0647 \u0634\u062f","list_wishlist_title":"\u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0628\u0647 \u0644\u06cc\u0633\u062a \u0639\u0644\u0627\u0642\u0647 \u0645\u0646\u062f\u06cc \u0627\u0636\u0627\u0641\u0647 \u0634\u062f","list_wishlist_text":"\u0645\u062d\u0635\u0648\u0644\u0627\u062a \u0628\u0627 \u0645\u0648\u0641\u0642\u06cc\u062a \u0628\u0647 \u0644\u06cc\u0633\u062a \u0639\u0644\u0627\u0642\u0647 \u0645\u0646\u062f\u06cc \u0627\u0636\u0627\u0641\u0647 \u0634\u062f.","err_title":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u06a9\u0627\u0631\u062a \u062e\u0631\u06cc\u062f \u0627\u0636\u0627\u0641\u0647 \u0646\u0634\u062f","err_text":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u06a9\u0627\u0631\u062a \u062e\u0631\u06cc\u062f \u0627\u0636\u0627\u0641\u0647 \u0646\u0634\u062f","err_wishlist_title":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u0644\u06cc\u0633\u062a \u0639\u0644\u0627\u0642\u0647 \u0645\u0646\u062f\u06cc \u0627\u0636\u0627\u0641\u0647 \u0646\u0634\u062f","err_wishlist_text":"\u0645\u062d\u0635\u0648\u0644 \u0628\u0647 \u0644\u06cc\u0633\u062a \u0639\u0644\u0627\u0642\u0647 \u0645\u0646\u062f\u06cc \u0627\u0636\u0627\u0641\u0647 \u0646\u0634\u062f"};
+</script>
+
+    <link href="/media/templates/site/netparsilight/css/netparsilight.css" rel="stylesheet">
+    <style>
+        /* WOSHE.CO — 404 page */
+
+        @font-face{ font-family:'Anjoman'; font-weight:200; font-display:swap; src:local('Anjoman ExtraLight'),local('Anjoman-ExtraLight'),url('../fonts/Anjoman-ExtraLight.woff2') format('woff2'),url('../fonts/Anjoman-ExtraLight.woff') format('woff'); }
+        @font-face{ font-family:'Anjoman'; font-weight:300; font-display:swap; src:local('Anjoman Light'),local('Anjoman-Light'),url('../fonts/Anjoman-Light.woff2') format('woff2'),url('../fonts/Anjoman-Light.woff') format('woff'); }
+        @font-face{ font-family:'Anjoman'; font-weight:400; font-display:swap; src:local('Anjoman'),local('Anjoman-Regular'),url('../fonts/Anjoman-Regular.woff2') format('woff2'),url('../fonts/Anjoman-Regular.woff') format('woff'); }
+        @font-face{ font-family:'Anjoman'; font-weight:500; font-display:swap; src:local('Anjoman Medium'),local('Anjoman-Medium'),url('../fonts/Anjoman-Medium.woff2') format('woff2'),url('../fonts/Anjoman-Medium.woff') format('woff'); }
+        :root{
+            --ink:#5A4A38;
+            --ink-soft:#86745F;
+            --mute:#A89886;
+            --accent:#C2AE92;
+            --line:rgba(90,74,56,.14);
+            --serif:'Anjoman','Vazirmatn',sans-serif;
+            --sans:'Anjoman','Vazirmatn',sans-serif;
+            --latin:'Maven Pro',sans-serif;
+        }
+        *{box-sizing:border-box; margin:0; padding:0;}
+        html{scroll-behavior:smooth;}
+        body{
+            background:#F3ECE1;
+            color:var(--ink); font-family:var(--sans); font-weight:400; line-height:1.9;
+            -webkit-font-smoothing:antialiased; overflow-x:hidden;
+        }
+        /* cream gradient backdrop, shifts with scroll */
+        .bg-cream{ position:fixed; inset:0; z-index:-1; pointer-events:none;
+            background:linear-gradient(180deg, #E6DAC8 0%, #EFE6D8 35%, #F6F0E6 70%, #FAF6EF 100%); }
+        .bg-cream .glow{ position:absolute; border-radius:50%; filter:blur(90px); will-change:transform; }
+        .bg-cream .g1{ width:60vmax; height:60vmax; top:-20vmax; right:-15vmax; background:radial-gradient(circle, rgba(255,252,246,.7), transparent 70%); }
+        .bg-cream .g2{ width:55vmax; height:55vmax; bottom:-25vmax; left:-18vmax; background:radial-gradient(circle, rgba(255,250,242,.8), transparent 70%); }
+        .bg-cream .paper{ position:absolute; inset:0; opacity:.035; mix-blend-mode:multiply;
+            background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
+
+        img{max-width:100%; display:block;}
+        a{color:inherit; text-decoration:none;}
+        .wrap{max-width:1180px; margin:0 auto; padding:0 6vw;}
+        .hairline{border:none; border-top:1px solid var(--line); margin:0;}
+        .eyebrow{ font-family:var(--latin); font-weight:400; font-size:.74rem; letter-spacing:.22em; text-transform:uppercase; color:var(--ink-soft); display:block; direction:ltr; unicode-bidi:isolate; line-height:1; }
+        h1,h2,h3{ font-family:var(--serif); font-weight:300; color:var(--ink); line-height:1.35; }
+        p{ color:var(--ink-soft); font-weight:300; }
+        p a, li a{ color:var(--ink); border-bottom:1px solid rgba(90,74,56,.3); transition:border-color .3s ease, color .3s ease; }
+        p a:hover, li a:hover{ color:var(--accent); border-color:var(--accent); }
+
+        /* ---------- HEADER (same as home) ---------- */
+        header{ position:fixed; inset:0 0 auto 0; z-index:40; display:flex; align-items:center; justify-content:space-between; padding:1.6rem 6vw; color:var(--ink); }
+        header::before{ content:''; position:absolute; left:0; right:0; top:0; height:100%; z-index:-1; pointer-events:none;
+            background:rgba(248,243,235,.78); -webkit-backdrop-filter:blur(16px); backdrop-filter:blur(16px); border-bottom:1px solid var(--line);
+            opacity:0; transition:opacity .6s ease; }
+        header.is-scrolled::before{ opacity:1; }
+        header .wordmark{ order:2; font-family:var(--latin); font-weight:500; font-size:1.25rem; letter-spacing:.05em; }
+        header .icons{ order:1; display:flex; gap:1.2rem; }
+        header svg{ width:21px; height:21px; stroke:currentColor; fill:none; stroke-width:1.2; cursor:pointer; }
+        header nav{ display:none; }
+        header .d-only{ display:none; }
+        @media (min-width:821px){
+            header nav{ display:flex; gap:2.2rem; font-size:.84rem; letter-spacing:.03em; position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); white-space:nowrap; }
+            header nav a{ opacity:.92; transition:opacity .3s ease; }
+            header nav a:hover{ opacity:.6; }
+            header .d-only{ display:block; }
+        }
+        .mega{ display:none; }
+        @media (min-width:821px){
+            .mega{ display:block; position:fixed; left:0; right:0; top:0; z-index:-1; padding:6.2rem 6vw 3.4rem;
+                background:rgba(249,245,238,.92);
+                -webkit-backdrop-filter:blur(18px) saturate(1.1); backdrop-filter:blur(18px) saturate(1.1);
+                border-bottom:1px solid var(--line);
+                opacity:0; visibility:hidden; transform:translateY(-10px);
+                transition:opacity .5s ease, transform .5s ease, visibility 0s linear .5s; }
+            header.mega-open .mega{ opacity:1; visibility:visible; transform:translateY(0); transition:opacity .5s ease, transform .5s ease, visibility 0s; }
+            header.mega-open::before{ opacity:0 !important; }
+            .mega-inner{ display:flex; justify-content:center; gap:6rem; direction:rtl; }
+            .mega-col{ min-width:9rem; padding-inline-start:2rem; border-inline-start:1px solid var(--line); }
+            .mega-col:first-child{ border:none; padding:0; }
+            .mega-col a{ display:block; font-family:var(--sans); font-weight:300; font-size:.84rem; color:var(--ink-soft); letter-spacing:.02em; margin-bottom:.95rem; transition:color .3s ease, transform .3s ease; }
+            .mega-col a:hover{ color:var(--ink); transform:translateX(-3px); }
+            .mega-col .mega-h{ font-weight:400; font-size:.95rem; color:var(--ink); margin-bottom:1.4rem; letter-spacing:.04em; }
+            .mega-col .mega-h::after{ content:''; display:block; width:18px; height:1px; background:var(--accent); margin-top:.7rem; }
+            .mega-close{ position:absolute; top:5.6rem; left:6vw; background:none; border:none; color:var(--ink-soft); font-size:1.2rem; cursor:pointer; opacity:.7; transition:opacity .3s ease; }
+            .mega-close:hover{ opacity:1; }
+            header nav a.has-mega{ position:relative; }
+            header.mega-open nav a.has-mega::after{ content:''; position:absolute; left:0; right:0; bottom:-6px; height:1px; background:var(--ink); }
+        }
+
+        /* ---------- PAGE HERO ---------- */
+        .c-hero{ position:relative; min-height:88vh; display:flex; align-items:center; text-align:center; padding:10rem 0 8rem; }
+        .c-hero-in{ position:relative; width:100%; display:flex; flex-direction:column; align-items:center; }
+        .c-hero .eyebrow{ color:var(--mute); margin-bottom:2.4rem; font-size:.68rem; letter-spacing:.34em; }
+        .c-hero h1{ font-size:clamp(2.8rem,5.4vw,4.2rem); font-weight:200; letter-spacing:.02em; line-height:1.05; }
+        .c-hero-latin{ font-family:var(--latin); font-size:.78rem; letter-spacing:.6em; padding-left:.6em; text-transform:uppercase; color:var(--mute); margin-top:1.4rem; direction:ltr; }
+        .c-rule{ display:block; width:28px; height:1px; background:var(--accent); margin:2.6rem auto; }
+        .c-lead{ max-width:52ch; font-size:.9rem; line-height:2.3; color:var(--ink-soft); }
+        .c-scroll{ position:absolute; bottom:2.6rem; left:50%; transform:translateX(-50%); width:1px; height:52px; background:var(--line); overflow:hidden; }
+        .c-scroll span{ position:absolute; left:0; top:-40%; width:1px; height:40%; background:var(--ink-soft); animation:scrollLine 2.8s ease-in-out infinite; }
+        @keyframes scrollLine{ 0%{ top:-40%; } 100%{ top:100%; } }
+
+        /* ---------- CATEGORY ROWS ---------- */
+        .c-rows{ padding-top:4rem; padding-bottom:6rem; }
+        .c-row{ display:grid; grid-template-columns:1.3fr 1fr; gap:4vw; align-items:center; margin-bottom:13rem; }
+        .c-row--alt{ grid-template-columns:1fr 1.3fr; }
+        @media (min-width:821px){
+            .c-row .c-media{ margin-inline-start:calc(-6vw - (100vw - min(1180px,100vw))/2); }
+            .c-row--alt .c-media{ margin-inline-start:0; margin-inline-end:calc(-6vw - (100vw - min(1180px,100vw))/2); }
+        }
+        @media (min-width:1501px){
+            .c-row .c-media{ margin-inline-start:-16.67vw; }
+            .c-row--alt .c-media{ margin-inline-start:0; margin-inline-end:-16.67vw; }
+        }
+        .c-row:last-child{ margin-bottom:0; }
+        .c-row--alt .c-media{ order:2; }
+        .c-row--alt .c-copy{ order:1; }
+        .c-media{ position:relative; display:block; aspect-ratio:16/10; align-self:center; overflow:hidden;
+            background:rgba(255,253,249,.45); }
+        .c-media .c-img{ position:absolute; inset:0; background-size:cover; background-position:center; transition:transform 1.4s cubic-bezier(.2,.7,.2,1); will-change:transform; }
+        .c-media:hover .c-img{ transform:scale(1.04); }
+        .c-media .c-ph{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:.8rem; color:var(--mute); letter-spacing:.04em; }
+        .c-media.has-img .c-ph{ display:none; }
+        .c-media .c-num{ display:none; }
+        .c-media.has-img .c-num{ color:rgba(255,250,242,.85); }
+        .c-copy{ max-width:42rem; }
+        .c-copy .eyebrow{ margin-bottom:1.3rem; color:var(--mute); font-size:.66rem; letter-spacing:.32em; }
+        .c-copy h2{ font-size:clamp(1.6rem,2.4vw,2rem); font-weight:200; letter-spacing:.01em; }
+        .c-copy .c-rule{ margin:1.8rem 0 1.9rem; }
+        .c-copy p{ font-size:.86rem; line-height:2.3; margin-bottom:1rem; }
+        .c-copy .c-note{ font-size:.78rem; color:var(--mute); }
+        .c-styles{ list-style:none; margin:1.6rem 0 1.2rem; }
+        .c-styles li{ font-size:.8rem; font-weight:300; color:var(--ink-soft); line-height:2; padding:.7rem 0; }
+        .c-styles li b{ display:block; font-weight:400; color:var(--ink); font-size:.84rem; }
+        .c-link{ display:inline-block; margin-top:1.8rem; font-size:.82rem; font-weight:400; letter-spacing:.03em; color:var(--ink); padding:.75rem 2.2rem; border:1px solid rgba(90,74,56,.55); transition:background .4s ease, color .4s ease, border-color .4s ease; }
+        .c-link:hover{ background:var(--ink); border-color:var(--ink); color:#F7F1E7; }
+
+
+        /* ---- rows: large image, wide text below ---- */
+        .c-row, .c-row--alt{ display:block; margin-bottom:11rem; }
+        .c-row .c-media, .c-row--alt .c-media{ order:0; width:auto; }
+        @media (min-width:821px){
+            .c-row .c-media{ margin-inline-start:calc(-6vw - (100vw - min(1180px,100vw))/2); margin-inline-end:8%; }
+            .c-row--alt .c-media{ margin-inline-start:8%; margin-inline-end:calc(-6vw - (100vw - min(1180px,100vw))/2); }
+            .c-copy{ max-width:none; display:grid; grid-template-columns:16rem 1fr; column-gap:4rem; align-items:start; margin-top:3rem; margin-inline-end:8%; }
+            .c-row--alt .c-copy{ margin-inline-end:0; margin-inline-start:8%; }
+            .c-copy .eyebrow, .c-copy h2, .c-copy > .c-rule{ grid-column:1; }
+            .c-copy > p, .c-copy > .c-link{ grid-column:2; }
+            .c-copy > p:first-of-type{ grid-row:1 / span 3; }
+            .c-copy > .c-rule{ margin:1.4rem 0 0; }
+            .c-copy > .c-link{ justify-self:start; margin-top:1.2rem; }
+        }
+        @media (min-width:1501px){
+            .c-row .c-media{ margin-inline-start:-16.67vw; }
+            .c-row--alt .c-media{ margin-inline-end:-16.67vw; }
+        }
+
+        /* ---- description: 3 lines, expandable ---- */
+        .c-copy > p{ display:none; }
+        .c-copy > p:first-of-type{ display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; margin-bottom:0; }
+        .c-copy.open > p{ display:block; -webkit-line-clamp:unset; margin-bottom:1rem; }
+        .c-more{ grid-column:2; justify-self:start; background:none; border:none; padding:0; margin-top:.9rem; cursor:pointer;
+            font-family:var(--sans); font-weight:300; font-size:.76rem; color:var(--mute); letter-spacing:.02em; transition:color .3s ease; }
+        .c-more:hover{ color:var(--ink); }
+        .c-more::after{ content:' +'; }
+        .c-copy.open .c-more::after{ content:' −'; }
+        @media (max-width:820px){ .c-more{ display:block; } }
+        /* ---------- STATEMENT ---------- */
+        .c-statement{ text-align:center; padding-top:10rem; padding-bottom:12rem; }
+        .c-orn{ display:block; width:28px; height:1px; background:var(--accent); margin:0 auto 3rem; font-size:0; }
+        .c-quote{ font-family:var(--serif); font-weight:200; font-size:clamp(1.25rem,2vw,1.6rem); line-height:2; color:var(--ink); max-width:34ch; margin:0 auto 2rem; }
+        .c-quote-sub{ font-size:.82rem; color:var(--mute); max-width:54ch; margin:0 auto; line-height:2.1; }
+
+        /* ---------- JOURNAL ---------- */
+        .c-journal{ position:relative; padding-top:7rem; padding-bottom:12rem; }
+        .c-journal::before{ content:''; position:absolute; top:0; bottom:0; left:50%; width:100vw; transform:translateX(-50%); z-index:-1;
+            background:rgba(224,209,188,.5); border-top:1px solid rgba(90,74,56,.12); }
+        .j-head{ text-align:center; margin-bottom:6rem; }
+        .j-head .eyebrow{ margin-bottom:1rem; }
+        .j-head .eyebrow{ font-size:.66rem; letter-spacing:.34em; color:var(--mute); }
+        .j-head-title{ font-family:var(--serif); font-weight:200; font-size:1.45rem; color:var(--ink); }
+        .j-layout{ display:grid; grid-template-columns:12rem 1fr; gap:7rem; align-items:start; }
+        .j-index{ position:sticky; top:7.5rem; display:flex; flex-direction:column; gap:.2rem; }
+        .j-index a{ display:flex; align-items:baseline; gap:.8rem; font-size:.78rem; font-weight:300; color:var(--mute); padding:.45rem 0; transition:color .3s ease; }
+        .j-index a i{ font-style:normal; font-family:var(--latin); font-size:.64rem; letter-spacing:.12em; color:var(--mute); min-width:1.4rem; }
+        .j-index a:hover, .j-index a.active{ color:var(--ink); }
+        .j-index a.active i{ color:var(--accent); }
+        .j-body{ max-width:40rem; }
+        .j-ch{ position:relative; margin-bottom:6.5rem; scroll-margin-top:7rem; }
+        .j-ch:last-child{ border-bottom:none; margin-bottom:0; }
+        .j-no{ display:block; font-family:var(--latin); font-size:.66rem; letter-spacing:.24em; color:var(--mute); margin-bottom:1.2rem; direction:ltr; text-align:right; }
+        .j-ch h2{ font-size:clamp(1.2rem,1.8vw,1.45rem); font-weight:300; margin-bottom:1.6rem; letter-spacing:.005em; }
+        .j-ch p{ font-size:.86rem; line-height:2.3; margin-bottom:1rem; }
+        .j-acc{ margin-top:1.8rem; border-top:1px solid var(--line); }
+        .j-acc details{ border-bottom:1px solid var(--line); }
+        .j-acc summary{ list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1.15rem 0; }
+        .j-acc summary::-webkit-details-marker{ display:none; }
+        .j-acc summary h3{ font-size:.9rem; font-weight:300; letter-spacing:0; transition:color .3s ease; }
+        .j-acc summary:hover h3{ color:var(--accent); }
+        .j-plus{ position:relative; width:12px; height:12px; flex:none; }
+        .j-plus::before, .j-plus::after{ content:''; position:absolute; left:0; right:0; top:50%; height:1px; background:var(--ink-soft); transition:transform .4s ease; }
+        .j-plus::after{ transform:rotate(90deg); }
+        details[open] .j-plus::after{ transform:rotate(0); }
+        .j-acc details > p{ padding-bottom:.4rem; animation:accIn .5s ease; }
+        .j-acc details > p:last-child{ padding-bottom:1.4rem; }
+        @keyframes accIn{ from{ opacity:0; transform:translateY(-4px); } to{ opacity:1; transform:none; } }
+        .j-care{ list-style:none; margin-top:2rem; }
+        .j-care li{ display:flex; align-items:baseline; gap:1.4rem; padding:1rem 0; border-top:1px solid var(--line); }
+        .j-care li:last-child{ border-bottom:1px solid var(--line); }
+        .j-care li i{ font-style:normal; font-family:var(--latin); font-size:.64rem; letter-spacing:.18em; color:var(--mute); flex:none; }
+        .j-care li span{ font-size:.84rem; font-weight:300; color:var(--ink-soft); line-height:1.9; }
+
+        /* ---------- REVEAL ---------- */
+        .reveal{ opacity:0; transform:translateY(28px); transition:opacity 1.1s ease, transform 1.1s cubic-bezier(.2,.7,.2,1); }
+        .reveal.in{ opacity:1; transform:none; }
+        @media (prefers-reduced-motion:reduce){ .reveal{ opacity:1; transform:none; transition:none; } }
+
+        /* ---------- FOOTER (light) ---------- */
+        footer{ background:transparent; color:var(--ink-soft); padding:5rem 0 2.4rem; border-top:1px solid var(--line); }
+        footer .wordmark{ font-family:var(--latin); font-size:1.1rem; letter-spacing:.4em; padding-right:.4em; color:var(--ink); margin-bottom:2.8rem; display:inline-block; }
+        .foot-grid{ display:grid; grid-template-columns:.9fr 1.1fr 1.1fr 2.6fr .8fr; gap:0; padding-bottom:2.4rem; }
+        .foot-grid .fcol{ padding:0 1.8rem; border-inline-start:1px solid var(--line); }
+        .foot-grid .fcol:first-child{ border-inline-start:none; padding-inline-start:0; }
+        .foot-grid h4{ font-family:var(--sans); font-weight:400; color:var(--ink); font-size:.86rem; margin-bottom:1.3rem; }
+        .foot-grid p, .foot-grid a{ font-size:.8rem; font-weight:300; color:var(--ink-soft); display:block; margin-bottom:.75rem; transition:color .3s ease; }
+        .foot-grid a:hover{ color:var(--ink); }
+        .fcontact dl{ display:grid; grid-template-columns:auto 1fr; column-gap:1.4rem; row-gap:.75rem; font-size:.8rem; }
+        .fcontact dt{ color:var(--mute); white-space:nowrap; font-weight:300; }
+        .fcontact dd{ color:var(--ink); margin:0; font-weight:300; }
+        .fcontact dd a{ display:inline; margin:0; color:var(--ink); }
+        .fbadge{ display:flex; align-items:flex-start; justify-content:center; }
+        .enamad-slot{ width:96px; height:110px; border:1px dashed rgba(90,74,56,.22); border-radius:8px; display:flex; align-items:center; justify-content:center; font-family:var(--latin); font-size:.7rem; letter-spacing:.08em; color:var(--mute); }
+        footer .hairline{ border-color:var(--line); margin:1.6rem 0; }
+        .foot-bottom{ display:flex; justify-content:space-between; font-size:.72rem; color:var(--mute); flex-wrap:wrap; gap:.6rem; }
+        @media (min-width:821px){ .fcontact dd, .foot-grid .fcol > a, .foot-grid h4{ white-space:nowrap; } }
+
+        /* ---------- MOBILE ---------- */
+        @media (max-width:820px){
+            .c-hero{ min-height:86vh; padding:8rem 0 6rem; }
+            .c-lead{ font-size:.88rem; }
+            .c-rows{ padding-top:3rem; }
+            .c-row, .c-row--alt{ grid-template-columns:1fr; gap:2.4rem; margin-bottom:7rem; }
+            .c-media{ margin:0 -6vw !important; }
+            .c-copy{ margin-top:2.2rem; }
+            .c-row--alt .c-media{ order:0; }
+            .c-copy{ max-width:none; }
+            .c-statement{ padding-top:6rem; padding-bottom:7rem; }
+            .j-ch{ margin-bottom:4.5rem; }
+            .j-layout{ grid-template-columns:1fr; gap:0; }
+            .j-index{ display:none; }
+            .foot-grid{ grid-template-columns:1fr; }
+            .foot-grid .fcol{ padding:0; border:none; }
+            .d-only-f{ display:none !important; }
+        }
+
+        /* ---------- LARGE SCREENS: scale 1500px layout ---------- */
+        @media (min-width:1501px){
+            html{ font-size:1.0667vw; }
+            .wrap{ max-width:none; padding-left:16.67vw; padding-right:16.67vw; }
+            header svg{ width:1.4vw; height:1.4vw; }
+            .enamad-slot{ width:6.4rem; height:7.3rem; }
+        }
+
+        /* ======================= PRODUCT LISTING ======================= */
+        .p-hero{ min-height:auto; padding:11rem 0 5rem; }
+        .p-hero h1{ font-size:clamp(1.1rem,1.5vw,1.35rem); font-weight:300; letter-spacing:.02em; }
+        .p-hero .eyebrow{ margin-bottom:1.4rem; }
+        .p-hero .c-hero-latin{ font-size:.66rem; margin-top:.9rem; }
+        .p-hero .c-rule{ margin:1.8rem auto; }
+        @media (min-width:821px){ .p-hero .c-lead{ max-width:92ch; } }
+        .p-bar{ display:flex; justify-content:space-between; align-items:center; padding-top:1.4rem; padding-bottom:1.4rem; margin-bottom:3.5rem;
+            border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+        .p-count{ font-size:.78rem; font-weight:300; color:var(--mute); }
+        .p-count b{ font-weight:400; color:var(--ink); }
+        .p-sort{ display:flex; align-items:center; gap:1.6rem; font-size:.78rem; font-weight:300; color:var(--mute); }
+        .p-sort button{ background:none; border:none; cursor:pointer; font-family:var(--sans); font-weight:300; font-size:.78rem; color:var(--ink-soft); padding:.2rem 0; border-bottom:1px solid transparent; transition:color .3s ease, border-color .3s ease; }
+        .p-sort button:hover{ color:var(--ink); }
+        .p-sort button.active{ color:var(--ink); border-color:var(--ink); }
+
+        .p-grid{ display:grid; grid-template-columns:repeat(4,1fr); column-gap:1.4rem; row-gap:4rem; }
+        @media (min-width:1101px){
+            .p-grid-wrap{ max-width:none; padding-left:5vw; padding-right:5vw; }
+            .p-grid{ grid-template-columns:repeat(5,1fr); column-gap:2.4vw; row-gap:5rem; }
+        }
+        .p-card{ display:block; color:inherit; direction:ltr; }
+        .p-media{ position:relative; aspect-ratio:3/4.4; overflow:hidden; margin-bottom:1.1rem; background:linear-gradient(160deg, color-mix(in srgb, var(--tone) 70%, #fff), var(--tone)); }
+        .p-media .p-img{ position:absolute; inset:0; background-size:cover; background-position:center; transition:transform 1.4s cubic-bezier(.2,.7,.2,1), filter .6s ease; }
+        .p-card:hover .p-img{ transform:scale(1.04); filter:brightness(1.04); }
+        .p-ph{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:.72rem; color:rgba(90,74,56,.45); direction:rtl; }
+        .p-media.has-img .p-ph{ display:none; }
+        .p-info{ text-align:left; }
+        .p-info h3{ font-family:var(--latin); font-weight:400; font-size:.95rem; letter-spacing:.01em; color:var(--ink); margin-bottom:.25rem; line-height:1.5; }
+        .p-sku{ display:block; font-family:var(--latin); font-size:.66rem; letter-spacing:.06em; color:var(--mute); margin-bottom:.6rem; }
+        .p-price{ position:relative; display:inline-block; cursor:pointer; font-family:var(--sans); font-weight:400; font-size:.84rem; color:var(--ink); letter-spacing:.03em; }
+        .p-price small{ font-size:.6rem; color:var(--mute); }
+        .p-price .p-val, .p-price .p-cta{ display:inline-block; transition:opacity .45s ease, transform .45s ease; }
+        .p-price .p-cta{ position:absolute; left:0; top:0; white-space:nowrap; opacity:0; transform:translateY(4px); font-size:.8rem; border-bottom:1px solid rgba(90,74,56,.45); padding-bottom:2px; direction:rtl; }
+        .p-price:hover .p-val{ opacity:0; transform:translateY(-4px); }
+        .p-price:hover .p-cta{ opacity:1; transform:none; }
+
+        /* pagination */
+        .p-pages{ display:flex; justify-content:center; align-items:center; gap:.5rem; margin:7rem 0 10rem; direction:rtl; }
+        .p-pages a, .p-dots{ min-width:2.4rem; height:2.4rem; display:inline-flex; align-items:center; justify-content:center; font-size:.82rem; font-weight:300; color:var(--ink-soft); }
+        .p-num{ border:1px solid transparent; transition:border-color .35s ease, color .35s ease, background .35s ease; }
+        .p-num:hover{ border-color:var(--line); color:var(--ink); }
+        .p-num.active{ background:var(--ink); color:#F7F1E7; border-color:var(--ink); }
+        .p-arrow{ font-family:var(--latin); font-size:.9rem !important; color:var(--ink) !important; border:1px solid rgba(90,74,56,.35); margin:0 .6rem; transition:background .35s ease, color .35s ease; }
+        .p-arrow:hover{ background:var(--ink); color:#F7F1E7 !important; }
+        .p-dots{ color:var(--mute); min-width:1.6rem; }
+
+        @media (max-width:1100px){ .p-grid{ grid-template-columns:repeat(3,1fr); } }
+        @media (max-width:820px){
+            .p-hero{ padding:8.5rem 0 3.5rem; }
+            .p-bar{ flex-direction:column; align-items:flex-start; gap:.9rem; margin-bottom:2.4rem; }
+            .p-sort{ gap:1.1rem; }
+            .p-grid{ grid-template-columns:repeat(2,1fr); column-gap:.9rem; row-gap:2.6rem; }
+            .p-info h3{ font-size:.82rem; }
+            .p-pages{ margin:4.5rem 0 6rem; gap:.25rem; }
+            .p-pages a, .p-dots{ min-width:2.1rem; height:2.1rem; }
+            .p-arrow{ margin:0 .3rem; }
+        }
+
+        /* ---- product cards: pure fade on scroll ---- */
+        .p-card.reveal{ opacity:0; transform:none; filter:none; transition:opacity 1.6s cubic-bezier(.4,0,.2,1); }
+        .p-card.reveal.in{ opacity:1; }
+        @media (prefers-reduced-motion:reduce){ .p-card.reveal{ opacity:1; } }
+
+        /* ======================= SINGLE PRODUCT ======================= */
+        .sp{ padding-top:7.5rem; }
+        .sp-crumb{ display:flex; gap:.6rem; font-size:.72rem; font-weight:300; color:var(--mute); padding-top:1.6rem; padding-bottom:2.6rem; }
+        .sp-crumb a{ color:var(--mute); transition:color .3s ease; }
+        .sp-crumb a:hover{ color:var(--ink); }
+        .sp-crumb span{ opacity:.5; }
+
+        .sp-main{ display:grid; grid-template-columns:1.25fr 1fr; gap:6vw; align-items:start; padding-bottom:9rem; }
+
+        /* gallery */
+        .sp-gallery{ display:grid; grid-template-columns:4.2rem 1fr; gap:1.2rem; align-items:start; }
+        .sp-thumbs{ display:flex; flex-direction:column; gap:.7rem; position:sticky; top:7rem; }
+        .sp-thumb{ aspect-ratio:3/4; width:100%; border:none; padding:0; cursor:pointer; background:var(--tone) center/cover no-repeat; opacity:.55; outline:1px solid transparent; outline-offset:3px; transition:opacity .4s ease, outline-color .4s ease; }
+        .sp-thumb:hover{ opacity:.85; }
+        .sp-thumb.active{ opacity:1; outline-color:rgba(90,74,56,.45); }
+        .sp-stage{ position:relative; aspect-ratio:4/5; overflow:hidden; background:linear-gradient(160deg, color-mix(in srgb, #E9DCCB 70%, #fff), #E9DCCB); }
+        .sp-slide{ position:absolute; inset:0; background:linear-gradient(160deg, color-mix(in srgb, var(--tone) 65%, #fff), var(--tone)) ; background-size:cover; background-position:center; opacity:0; transition:opacity 1s cubic-bezier(.4,0,.2,1); }
+        .sp-slide.active{ opacity:1; }
+        .sp-ph{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; font-size:.74rem; color:rgba(90,74,56,.45); }
+        .sp-slide.has-img .sp-ph{ display:none; }
+        .sp-dots{ display:none; }
+
+        /* info */
+        .sp-info{ position:sticky; top:7.5rem; max-width:24rem; }
+        .sp-info .eyebrow{ font-size:.62rem; letter-spacing:.3em; color:var(--mute); margin-bottom:1.3rem; }
+        .sp-name{ font-family:var(--latin); font-weight:400; font-size:1.05rem; letter-spacing:.02em; line-height:1.6; color:var(--ink); direction:ltr; text-align:right; }
+        .sp-sku{ display:block; font-family:var(--latin); font-size:.66rem; letter-spacing:.08em; color:var(--mute); margin-top:.5rem; direction:ltr; text-align:right; }
+        .sp-price{ margin-top:1.6rem; display:flex; align-items:baseline; gap:.5rem; color:var(--ink); }
+        .sp-amount{ font-family:var(--sans); font-weight:400; font-size:1.05rem; letter-spacing:.03em; }
+        .sp-price small{ font-size:.72rem; font-weight:300; color:var(--mute); }
+        .sp-rule{ display:block; height:1px; background:var(--line); margin:2rem 0; }
+
+        .sp-opt{ margin-bottom:2rem; }
+        .sp-opt-head{ display:flex; justify-content:space-between; font-size:.74rem; font-weight:300; color:var(--mute); margin-bottom:.9rem; }
+        .sp-opt-head b{ font-weight:400; color:var(--ink); }
+        .sp-chips{ display:flex; flex-wrap:wrap; gap:.5rem; }
+        .sp-chip{ font-family:var(--sans); font-weight:300; font-size:.76rem; color:var(--ink-soft); background:transparent; border:1px solid var(--line); padding:.55rem 1.1rem; cursor:pointer; transition:border-color .35s ease, color .35s ease; }
+        .sp-chip:hover{ border-color:rgba(90,74,56,.4); color:var(--ink); }
+        .sp-chip.active{ border-color:var(--ink); color:var(--ink); }
+
+        .sp-note{ display:block; margin-bottom:2rem; }
+        .sp-note-head{ display:flex; justify-content:space-between; align-items:baseline; font-size:.74rem; font-weight:300; color:var(--mute); margin-bottom:.4rem; }
+        .sp-count{ font-style:normal; font-family:var(--latin); font-size:.62rem; letter-spacing:.06em; }
+        .sp-note textarea{ width:100%; resize:none; border:none; border-bottom:1px solid var(--line); background:transparent; padding:.6rem 0; font-family:var(--sans); font-weight:300; font-size:.82rem; line-height:1.9; color:var(--ink); outline:none; transition:border-color .35s ease; }
+        .sp-note textarea::placeholder{ color:var(--mute); opacity:.8; }
+        .sp-note textarea:focus{ border-color:rgba(90,74,56,.55); }
+
+        .sp-actions{ display:flex; flex-direction:column; gap:.6rem; margin-bottom:2.4rem; }
+        .sp-btn{ width:100%; font-family:var(--sans); font-weight:400; font-size:.8rem; letter-spacing:.04em; padding:1rem 1.2rem; cursor:pointer; transition:background .4s ease, color .4s ease, border-color .4s ease; }
+        .sp-btn--buy{ background:var(--ink); color:#F7F1E7; border:1px solid var(--ink); }
+        .sp-btn--buy:hover{ background:transparent; color:var(--ink); }
+        .sp-btn--pp{ background:transparent; color:var(--ink); border:1px solid rgba(90,74,56,.4); }
+        .sp-btn--pp:hover{ border-color:var(--ink); }
+        .sp-btn .pp-word{ font-family:var(--latin); font-style:italic; letter-spacing:.01em; margin-inline-start:.25rem; }
+        .sp-btn .pp-word b{ font-weight:600; }
+
+        .sp-acc{ border-top:1px solid var(--line); }
+        .sp-acc details{ border-bottom:1px solid var(--line); }
+        .sp-acc summary{ list-style:none; cursor:pointer; display:flex; justify-content:space-between; align-items:center; padding:1.05rem 0; font-size:.8rem; font-weight:400; color:var(--ink); }
+        .sp-acc summary::-webkit-details-marker{ display:none; }
+        .sp-acc details > *:not(summary){ padding-bottom:1.3rem; animation:accIn .5s ease; }
+        .sp-acc p, .sp-care li{ font-size:.8rem; font-weight:300; line-height:2.1; color:var(--ink-soft); }
+        .sp-care{ list-style:none; }
+        .sp-care li{ padding-inline-start:1rem; position:relative; }
+        .sp-care li::before{ content:''; position:absolute; right:0; top:1.05em; width:4px; height:1px; background:var(--mute); }
+        .sp-contact{ display:grid; grid-template-columns:auto 1fr; column-gap:1.4rem; row-gap:.5rem; font-size:.8rem; font-weight:300; }
+        .sp-contact dt{ color:var(--mute); }
+        .sp-contact dd{ margin:0; color:var(--ink); text-align:left; }
+        .sp-studio{ margin-top:2rem; font-size:.74rem; font-weight:300; line-height:2.1; color:var(--mute); }
+
+        /* section heads */
+        .sp-sec-head{ text-align:center; margin-bottom:3.4rem; }
+        .sp-sec-head .eyebrow{ font-size:.62rem; letter-spacing:.32em; color:var(--mute); margin-bottom:1rem; }
+        .sp-sec-head h2{ font-size:clamp(1.05rem,1.4vw,1.2rem); font-weight:300; }
+
+        .sp-related{ padding-top:6rem; padding-bottom:8rem; border-top:1px solid var(--line); }
+        .sp-rel-grid{ grid-template-columns:repeat(5,1fr) !important; column-gap:1.4rem !important; }
+
+        /* galleries + journals (from home) */
+        .sp-branches{ padding-bottom:8rem; }
+        .branches{ display:grid; grid-template-columns:repeat(3,1fr); gap:1.6rem; }
+        .branch{ display:block; color:inherit; }
+        .branch .frame{ height:34vh; min-height:240px; margin-bottom:1.2rem; transition:filter .6s ease; }
+        .branch:hover .frame{ filter:brightness(1.08); }
+        .b1 .frame{ background:#2D1E14 url('../images/branch-farmanieh.jpg') 60% center/cover no-repeat; }
+        .b2 .frame{ background:#2D1E14 url('../images/branch-fereshteh.jpg') 65% center/cover no-repeat; }
+        .b3 .frame{ background:#2D1E14 url('../images/branch-zafaranieh.jpg') 55% center/cover no-repeat; }
+        .branch p{ text-align:center; font-size:.84rem; font-weight:300; color:var(--ink-soft); }
+        .sp-insta{ padding-bottom:9rem; }
+        .insta-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); direction:ltr; }
+        .insta-grid .cell{ aspect-ratio:1/1; position:relative; overflow:hidden; display:flex; align-items:flex-end; padding:1rem; transition:filter .5s ease; }
+        .insta-grid .cell:hover{ filter:brightness(1.12); }
+        .insta-grid .cell::after{ content:''; position:absolute; inset:0; background:linear-gradient(0deg, rgba(10,8,6,.5), transparent 55%); }
+        .insta-grid .cell span{ position:relative; z-index:2; color:#F4EDE0; font-size:.78rem; font-family:var(--latin); letter-spacing:.03em; }
+        .insta-grid .cell .ig{ display:inline-flex; align-items:center; gap:.5rem; direction:ltr; }
+        .insta-grid .cell .ig svg{ width:14px; height:14px; stroke:#F4EDE0; fill:none; stroke-width:1.3; flex:none; }
+        .i1{ background:#2D1E14 url('../images/instagram-woshe-co.jpg') center/cover no-repeat; }
+        .i2{ background:#2D1E14 url('../images/instagram-woshe-pastry.jpg') center/cover no-repeat; }
+        .i3{ background:#2D1E14 url('../images/instagram-woshe-wedding.jpg') center/cover no-repeat; }
+        .i4{ background:#2D1E14 url('../images/instagram-cacao-woshe.jpg') center/cover no-repeat; }
+
+        @media (min-width:1101px){ .sp-rel-grid{ column-gap:2.4vw !important; } }
+        @media (max-width:1100px){ .sp-rel-grid{ grid-template-columns:repeat(3,1fr) !important; } }
+        @media (max-width:820px){
+            .sp{ padding-top:5.5rem; }
+            .sp-crumb{ padding-bottom:1.4rem; }
+            .sp-main{ grid-template-columns:1fr; gap:2.4rem; padding-bottom:5rem; }
+            .sp-gallery{ display:block; margin:0 -6vw; }
+            .sp-thumbs{ display:none; }
+            .sp-stage{ aspect-ratio:4/5; }
+            .sp-dots{ display:flex; position:absolute; bottom:1rem; left:0; right:0; justify-content:center; gap:.5rem; z-index:2; }
+            .sp-dots i{ width:18px; height:1px; background:rgba(90,74,56,.3); transition:background .4s ease; }
+            .sp-dots i.on{ background:var(--ink); }
+            .sp-info{ position:static; max-width:none; }
+            .sp-related{ padding-top:4rem; padding-bottom:5rem; }
+            .sp-rel-grid{ grid-template-columns:repeat(2,1fr) !important; column-gap:.9rem !important; }
+            .sp-rel-grid .p-card:nth-child(5){ display:none; }
+            .branches{ grid-template-columns:1fr; }
+            .sp-branches{ padding-bottom:5rem; }
+            .insta-grid{ grid-template-columns:repeat(2,1fr); }
+            .sp-insta{ padding-bottom:5rem; }
+        }
+        @media (min-width:1501px){ .sp-thumbs{ top:7.5rem; } }
+
+        /* single-image gallery */
+        .sp-gallery--single{ display:block; }
+        .sp-gallery--single .sp-stage{ aspect-ratio:2/3; max-width:34rem; }
+        .sp-gallery--single .sp-slide{ background-position:center; }
+        @media (max-width:820px){ .sp-gallery--single .sp-stage{ max-width:none; aspect-ratio:4/5; } }
+
+        /* ======================= CONTACT ======================= */
+        .ct-hero{ min-height:auto; padding:11rem 0 5rem; }
+        .ct-hero h1{ font-size:clamp(1.1rem,1.5vw,1.35rem); font-weight:300; letter-spacing:.02em; }
+        .ct-hero .eyebrow{ margin-bottom:1.4rem; }
+        .ct-hero .c-hero-latin{ font-size:.66rem; margin-top:.9rem; }
+        .ct-hero .c-rule{ margin:1.8rem auto; }
+
+        .ct-main{ display:grid; grid-template-columns:1fr 1.25fr; gap:7vw; align-items:start; padding-top:3rem; padding-bottom:9rem; }
+        .ct-main .eyebrow, .ct-studios .eyebrow{ font-size:.62rem; letter-spacing:.32em; color:var(--mute); margin-bottom:1rem; }
+        .ct-main h2{ font-size:clamp(1.05rem,1.4vw,1.2rem); font-weight:300; margin-bottom:2.4rem; }
+
+        .ct-lines{ list-style:none; border-top:1px solid var(--line); }
+        .ct-lines li{ display:flex; justify-content:space-between; align-items:baseline; gap:1rem; padding:1.15rem 0; border-bottom:1px solid var(--line); }
+        .ct-lines span{ font-size:.76rem; font-weight:300; color:var(--mute); }
+        .ct-lines a{ font-family:var(--latin); font-size:.95rem; letter-spacing:.06em; color:var(--ink); transition:opacity .3s ease; }
+        .ct-lines a:hover{ opacity:.6; }
+        .ct-lines li a{ border-bottom:none; }
+        .ct-lines li a:hover{ color:var(--ink); }
+        .ct-pp{ margin-top:2.6rem; padding:1.6rem 1.6rem 1.7rem; border:1px solid var(--line); }
+        .ct-pp-head{ display:block; font-size:.76rem; font-weight:400; color:var(--ink); margin-bottom:.6rem; }
+        .ct-pp p{ font-size:.78rem; font-weight:300; line-height:2; color:var(--ink-soft); margin-bottom:.6rem; }
+        .ct-pp .pp-word{ font-family:var(--latin); font-style:italic; color:var(--ink); }
+        .ct-pp .pp-word b{ font-weight:600; }
+        .ct-pp a{ font-family:var(--latin); font-size:.9rem; letter-spacing:.06em; color:var(--ink); }
+
+        .ct-form{ display:flex; flex-direction:column; }
+        .ct-row{ display:grid; grid-template-columns:1fr 1fr; gap:2.4rem; }
+        .ct-field{ display:block; margin-bottom:2rem; }
+        .ct-field > span{ display:block; font-size:.74rem; font-weight:300; color:var(--mute); margin-bottom:.35rem; }
+        .ct-field i{ font-style:normal; color:var(--accent); }
+        .ct-field input, .ct-field textarea{ width:100%; border:none; border-bottom:1px solid var(--line); background:transparent; padding:.6rem 0; font-family:var(--sans); font-weight:300; font-size:.88rem; color:var(--ink); outline:none; resize:none; transition:border-color .35s ease; }
+        .ct-field input[dir="ltr"]{ font-family:var(--latin); text-align:right; }
+        .ct-field input:focus, .ct-field textarea:focus{ border-color:rgba(90,74,56,.6); }
+        .ct-send{ align-self:flex-start; margin-top:.6rem; font-family:var(--sans); font-weight:400; font-size:.8rem; letter-spacing:.04em; color:#F7F1E7; background:var(--ink); border:1px solid var(--ink); padding:.95rem 3.2rem; cursor:pointer; transition:background .4s ease, color .4s ease; }
+        .ct-send:hover{ background:transparent; color:var(--ink); }
+        .ct-ok{ display:block; margin-top:1rem; font-size:.76rem; font-weight:300; color:var(--ink-soft); min-height:1.2em; }
+
+        .ct-studios{ padding-top:6rem; padding-bottom:9rem; border-top:1px solid var(--line); }
+        .ct-st-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:2.2vw; }
+        .ct-st{ position:relative; }
+        .ct-st-img{ aspect-ratio:4/5; margin-bottom:1.5rem; background-color:#2D1E14; background-size:cover; background-position:center; transition:filter .6s ease; }
+        .ct-st:hover .ct-st-img{ filter:brightness(1.08); }
+        .s-zaf{ background-image:url('../images/branch-zafaranieh.jpg'); background-position:55% center; }
+        .s-fer{ background-image:url('../images/branch-fereshteh.jpg'); background-position:65% center; }
+        .s-far{ background-image:url('../images/branch-farmanieh.jpg'); background-position:60% center; }
+        .ct-st-no{ display:block; font-family:var(--latin); font-size:.64rem; letter-spacing:.22em; color:var(--mute); margin-bottom:.7rem; }
+        .ct-st h3{ font-size:.98rem; font-weight:300; margin-bottom:.5rem; }
+        .ct-st p{ font-size:.8rem; font-weight:300; line-height:2; color:var(--ink-soft); margin-bottom:1rem; }
+        .ct-map{ font-size:.76rem; color:var(--ink); padding-bottom:.3rem; border-bottom:1px solid rgba(90,74,56,.35); transition:opacity .3s ease; }
+        .ct-map::after{ content:' ↗'; font-family:var(--latin); }
+        .ct-map:hover{ opacity:.6; }
+        .ct .sp-insta{ padding-top:0; }
+
+        @media (max-width:820px){
+            .ct-hero{ padding:8.5rem 0 3rem; }
+            .ct-main{ grid-template-columns:1fr; gap:4.5rem; padding-bottom:5rem; }
+            .ct-form{ order:-1; }
+            .ct-row{ grid-template-columns:1fr; gap:0; }
+            .ct-send{ align-self:stretch; }
+            .ct-studios{ padding-top:4rem; padding-bottom:5rem; }
+            .ct-st-grid{ grid-template-columns:1fr; gap:3.4rem; }
+            .ct-st-img{ aspect-ratio:4/3; margin:0 -6vw 1.3rem; }
+        }
+
+        /* ---- route widget ---- */
+        .ct-map{ display:inline-flex; align-items:center; gap:.75rem; border-bottom:none !important; padding:0 !important; }
+        .ct-map::after{ content:none !important; }
+        .ct-pin{ position:relative; width:34px; height:34px; border-radius:50%; border:1px solid rgba(90,74,56,.35); display:inline-flex; align-items:center; justify-content:center; transition:background .45s ease, border-color .45s ease; }
+        .ct-pin svg{ width:15px; height:15px; fill:none; stroke:var(--ink); stroke-width:1.2; transition:transform .5s cubic-bezier(.3,1.6,.5,1), stroke .45s ease; }
+        .ct-pin-dot{ position:absolute; bottom:7px; left:50%; width:6px; height:1px; margin-left:-3px; background:var(--ink); opacity:.35; transition:transform .5s ease, opacity .45s ease, background .45s ease; }
+        .ct-map-t{ font-size:.76rem; color:var(--ink); letter-spacing:.02em; padding-bottom:.25rem; background:linear-gradient(var(--ink),var(--ink)) right bottom/0 1px no-repeat; transition:background-size .5s ease; }
+        .ct-map:hover{ opacity:1 !important; }
+        .ct-map:hover .ct-pin{ background:var(--ink); border-color:var(--ink); }
+        .ct-map:hover .ct-pin svg{ stroke:#F7F1E7; transform:translateY(-2px); }
+        .ct-map:hover .ct-pin-dot{ background:#F7F1E7; opacity:.6; transform:scaleX(1.6); }
+        .ct-map:hover .ct-map-t{ background-size:100% 1px; }
+
+        /* message box: closed frame */
+        .ct-field textarea{ border:1px solid var(--line); padding:.9rem 1rem; min-height:9rem; line-height:1.9; margin-top:.3rem; }
+        .ct-field textarea:focus{ border-color:rgba(90,74,56,.55); }
+
+        /* ======================= 404 — the wilted flower ======================= */
+        html:not(.js) .reveal, html:not(.js) .nf-in{ opacity:1 !important; transform:none !important; }
+        .nf-stage{ min-height:100vh; min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center; padding:8.5rem 0 5rem; text-align:center; }
+        .nf-art{ width:min(980px,92vw); }
+        .nf-svg{ width:100%; height:auto; overflow:visible; display:block; }
+        .ln{ fill:none; stroke:var(--ink); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; vector-effect:non-scaling-stroke; }
+        .ln[pathLength]{ stroke-dasharray:1; stroke-dashoffset:1; animation:nfDraw 1.6s cubic-bezier(.55,.1,.3,1) forwards; }
+        .d0{ animation-duration:2.2s !important; }
+        .d1{ animation-delay:.35s !important; } .d2{ animation-delay:.75s !important; } .d3{ animation-delay:1.05s !important; }
+        .d4{ animation-delay:.55s !important; } .d5{ animation-delay:1.25s !important; animation-duration:1.4s !important; }
+        .d6{ animation-delay:1.9s !important; animation-duration:1s !important; } .d7{ animation-delay:2.15s !important; animation-duration:1s !important; }
+        @keyframes nfDraw{ to{ stroke-dashoffset:0; } }
+        .leaf{ fill:rgba(160,150,120,0); transition:fill .8s ease; }
+        .bud{ fill:rgba(201,150,145,0); animation:nfDraw 1s cubic-bezier(.55,.1,.3,1) 2.15s forwards, nfBud 1.2s ease 2.9s forwards; }
+        @keyframes nfBud{ to{ fill:rgba(201,150,145,.38); } }
+        .d6.leaf{ animation:nfDraw 1s cubic-bezier(.55,.1,.3,1) 1.9s forwards, nfLeaf 1.2s ease 2.6s forwards; }
+        @keyframes nfLeaf{ to{ fill:rgba(150,145,110,.16); } }
+
+        /* idle: the head sways sadly */
+        .head{ transform-box:view-box; transform-origin:702px 142px; animation:nfSway 5.5s ease-in-out 3.2s infinite; }
+        @keyframes nfSway{ 0%,100%{ transform:rotate(0deg); } 50%{ transform:rotate(4deg); } }
+        .wilt{ transition:opacity .9s ease; }
+
+        /* petals */
+        .petal-rest{ fill:rgba(201,150,145,.55); stroke:var(--ink); stroke-width:1; vector-effect:non-scaling-stroke; opacity:0; animation:nfFade 1s ease 2.8s forwards; }
+        @keyframes nfFade{ to{ opacity:1; } }
+        .petal{ fill:rgba(201,150,145,.75); stroke:var(--ink); stroke-width:1; vector-effect:non-scaling-stroke; }
+        .fall{ opacity:0; transform-box:view-box; animation:nfFall 7s cubic-bezier(.45,.05,.55,.95) 3.6s infinite; }
+        @keyframes nfFall{
+            0%{ opacity:0; transform:translate(704px,206px) rotate(0deg); }
+            6%{ opacity:1; }
+            30%{ transform:translate(726px,262px) rotate(60deg); }
+            55%{ transform:translate(700px,320px) rotate(-20deg); }
+            80%{ opacity:1; transform:translate(724px,388px) rotate(40deg); }
+            92%,100%{ opacity:0; transform:translate(726px,394px) rotate(30deg); }
+        }
+
+        /* bloom (hidden until watered) */
+        .bloom{ opacity:0; }
+        .bloom .ln{ stroke-dashoffset:1; animation:none; }
+        .nf-revived .wilt, .nf-revived .fall{ opacity:0; }
+        .nf-revived .bloom{ opacity:1; }
+        .nf-revived .bloom .ln{ animation:nfDraw 1.4s cubic-bezier(.55,.1,.3,1) forwards; }
+        .nf-revived .bloom .leaf{ animation:nfDraw 1s ease .5s forwards, nfLeaf 1s ease 1.2s forwards; }
+        .nf-revived .bloom .bud{ animation:nfDraw 1.1s ease .7s forwards, nfBud 1s ease 1.5s forwards; }
+
+        /* watering can */
+        .can{ opacity:0; transform-box:view-box; transform-origin:378px 60px; transition:opacity .5s ease, transform .9s cubic-bezier(.3,1.4,.5,1); transform:translate(-20px,-10px) rotate(-8deg); }
+        .can .ln{ stroke-width:1.6; }
+        .drop{ fill:rgba(130,160,180,.8); opacity:0; }
+        .nf-watering .can{ opacity:1; transform:translate(0,0) rotate(14deg); }
+        .nf-watering .drop{ animation:nfDrop .9s ease-in infinite; }
+        .nf-watering .drop:nth-of-type(2){ animation-delay:.3s; } .nf-watering .drop:nth-of-type(3){ animation-delay:.6s; }
+        @keyframes nfDrop{ 0%{ opacity:0; transform:translate(0,0); } 15%{ opacity:1; } 100%{ opacity:0; transform:translate(46px,108px); } }
+
+        /* copy */
+        .nf-copy{ margin-top:2.2rem; display:flex; flex-direction:column; align-items:center; padding:0 6vw; }
+        .nf-copy .eyebrow{ font-size:.6rem; letter-spacing:.42em; padding-left:.42em; color:var(--mute); margin-bottom:1.3rem; }
+        .nf-copy h1{ font-size:clamp(1.15rem,1.7vw,1.5rem); font-weight:300; line-height:1.7; min-height:1.7em; }
+        .nf-msg{ display:inline-block; transition:opacity .5s ease, transform .5s ease; }
+        .nf-msg.out{ opacity:0; transform:translateY(6px); }
+        .nf-sub{ max-width:46ch; margin-top:.9rem; font-size:.84rem; line-height:2.2; color:var(--ink-soft); }
+        .nf-actions{ display:flex; align-items:center; gap:2rem; margin-top:2.4rem; }
+        .nf-home{ font-size:.8rem; color:#F7F1E7; background:var(--ink); border:1px solid var(--ink); padding:.9rem 2.2rem; transition:background .4s ease, color .4s ease; }
+        .nf-home:hover{ background:transparent; color:var(--ink); }
+        .nf-water{ display:inline-flex; align-items:center; gap:.55rem; background:none; border:none; cursor:pointer; font-family:var(--sans); font-weight:300; font-size:.8rem; color:var(--ink); padding:.3rem 0; border-bottom:1px solid rgba(90,74,56,.3); transition:border-color .3s ease, color .3s ease; }
+        .nf-water svg{ width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:1.3; transition:transform .5s ease; }
+        .nf-water:hover{ border-color:var(--ink); }
+        .nf-water:hover svg{ transform:translateY(2px); }
+        .nf-water[disabled]{ opacity:.45; pointer-events:none; }
+        .nf-links{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.6rem 1rem; margin-top:3rem; font-size:.74rem; font-weight:300; color:var(--mute); }
+        .nf-links span{ margin-left:.4rem; }
+        .nf-links a{ color:var(--ink-soft); transition:color .3s ease; }
+        .nf-links a:hover{ color:var(--ink); }
+        .nf-links i{ width:3px; height:3px; border-radius:50%; background:var(--accent); }
+
+        .nf-in{ opacity:0; transform:translateY(10px); animation:nfIn 1.4s cubic-bezier(.2,.7,.2,1) forwards; animation-delay:var(--d,0s); }
+        @keyframes nfIn{ to{ opacity:1; transform:none; } }
+        @media (prefers-reduced-motion:reduce){
+            .ln[pathLength], .bud, .d6.leaf{ animation:none !important; stroke-dashoffset:0; }
+            .petal-rest, .nf-in{ animation:none; opacity:1; transform:none; }
+            .fall, .head{ animation:none; }
+        }
+
+        @media (max-width:820px){
+            .nf-stage{ padding:7rem 0 4rem; min-height:auto; }
+            .nf-art{ width:100vw; }
+            .ln{ stroke-width:1.6; }
+            .nf-actions{ flex-direction:column; gap:1.3rem; }
+            .nf-home{ padding:.9rem 2.6rem; }
+        }
+        /* can v2 */
+        .can{ transform-origin:364px 90px; transform:translate(-24px,-14px) rotate(-6deg); }
+        .nf-watering .can{ transform:translate(0,0) rotate(34deg); }
+        .drops .drop{ opacity:0; }
+        .nf-watering .drops .drop{ animation:nfDrop2 .9s ease-in infinite; }
+        .nf-watering .drops .drop:nth-child(2){ animation-delay:.3s; } .nf-watering .drops .drop:nth-child(3){ animation-delay:.6s; }
+        @keyframes nfDrop2{ 0%{ opacity:0; transform:translate(0,0); } 15%{ opacity:1; } 100%{ opacity:0; transform:translate(52px,80px); } }
+        .drops{ transform-box:view-box; }
+        @media (max-width:820px){ .nf-art{ width:124vw; margin:0 -12vw; } }
+        .nf-stage{ overflow:hidden; }
+
+        /* English copy */
+        .nf-copy, .nf-copy h1, .nf-copy p, .nf-copy a, .nf-copy button{ font-family:var(--latin); }
+        .nf-copy h1{ font-weight:400; letter-spacing:.01em; }
+        .nf-sub{ font-size:.86rem; line-height:2; }
+        .nf-home, .nf-water{ font-size:.76rem; letter-spacing:.04em; }
+        .nf-links span{ margin:0 .4rem 0 0; }
+
+    </style>
+</head>
+
+
+
+
+<body class="site error_site   view- no-layout no-task dark home rtl">
+<div class="bg-cream" aria-hidden="true"><div class="glow g1"></div><div class="glow g2"></div><div class="paper"></div></div>
+<header class="dark">
+    <a href="https://woshe.co/" class="wordmark">Woshe.co</a>
+    <div class="wm" data-wm id="wm220">
+    <div class="wm-nav" role="navigation" aria-label="منوی اصلی">
+        <ul class="wm-list">
+                                            <li class="wm-item has-panel is-dropdown">
+                    <a class="wm-link" href="/trending" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p1039" dir="ltr">Trending at Woshe</a>                                            <ul class="wm-dd" id="wm220-p1039" aria-hidden="true"><li class="wm-dd-item"><a class="wm-dd-link" href="/trending/lily-bag">لیلی بگ</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/trending/rose-pocket">رز بگ</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/trending/aura">آئورا</a></li></ul>                                    </li>
+                                            <li class="wm-item">
+                    <a class="wm-link" href="/motif" dir="ltr">Woshe Motif</a>                                    </li>
+                                            <li class="wm-item">
+                    <a class="wm-link" href="/private-collection" dir="ltr">Private Collection</a>                                    </li>
+                                            <li class="wm-item has-panel is-dropdown">
+                    <a class="wm-link" href="/today" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p303" dir="ltr">Woshe Today</a>                                            <ul class="wm-dd" id="wm220-p303" aria-hidden="true"><li class="wm-dd-item"><a class="wm-dd-link" href="/today/daily">گل ارسال روز</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/today/cacao-roses">کاکائو و رز جاودان روزانه</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/today/viptoday">گل VIP ارسال روز</a></li></ul>                                    </li>
+                                            <li class="wm-item has-panel is-mega" data-wm-panel="wm220-p903">
+                    <span class="wm-link" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p903">گل</span>                                    </li>
+                                            <li class="wm-item has-panel is-mega" data-wm-panel="wm220-p902">
+                    <span class="wm-link" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p902">مناسبت‌</span>                                    </li>
+                                            <li class="wm-item has-panel is-dropdown">
+                    <a class="wm-link" href="/cakes" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p703">کیک</a>                                            <ul class="wm-dd" id="wm220-p703" aria-hidden="true"><li class="wm-dd-item"><a class="wm-dd-link" href="/cakes/3-mini-cakes">مینی کیک سه تایی</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/cakes/classic-line">کیک کلاسیک </a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/cakes/kids-line">کیک کودک </a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/cakes/birthday">کیک تولد</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/cakes/wedding">کیک عروسی و نامزدی</a></li><li class="wm-dd-item"><a class="wm-dd-link" href="/balloons">بادکنک</a></li></ul>                                    </li>
+                                            <li class="wm-item has-panel is-mega" data-wm-panel="wm220-p992">
+                    <span class="wm-link" aria-haspopup="true" aria-expanded="false" aria-controls="wm220-p992">وشه</span>                                    </li>
+                                            <li class="wm-item">
+                    <a class="wm-link" href="/cacao-roses">کاکائو و رز</a>                                    </li>
+                    </ul>
+    </div>
+    <div class="wm-panels">
+                                                                                                                    <div class="wm-mega" id="wm220-p903" aria-hidden="true">
+                    <div class="wm-mega-inner">
+                                                                            <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/bouquets">دسته گل</a>                                                                            <a class="wm-mega-link" href="/bouquets/teddy-bouquet">دسته گل تدی</a>                                                                            <a class="wm-mega-link" href="/bouquets/classic">دسته گل Classic</a>                                                                            <a class="wm-mega-link" href="/bouquets/vip">دسته گل VIP</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/flower-box">باکس گل</a>                                                                            <a class="wm-mega-link" href="/flower-box/classic">باکس گل Classic</a>                                                                            <a class="wm-mega-link" href="/flower-box/vip">باکس گل VIP</a>                                                                            <a class="wm-mega-link" href="/flower-box/kids">باکس گل کودک</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/pots">گلدان</a>                                                                            <a class="wm-mega-link" href="/pots/orchids">گلدان ارکیده</a>                                                                            <a class="wm-mega-link" href="/pots/clay-pot">گلدان سفالی</a>                                                                                                </div>
+                                                    <div class="wm-mega-col is-stack">
+                                                                    <a class="wm-mega-h" href="/flower-basket">سبد گل</a>                                                                                                </div>
+                                            </div>
+                    <button class="wm-mega-close" type="button" aria-label="بستن">&times;</button>
+                </div>
+                                                <div class="wm-mega" id="wm220-p902" aria-hidden="true">
+                    <div class="wm-mega-inner">
+                                                                            <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/birthday">تولد</a>                                                                            <a class="wm-mega-link" href="/birthday/birthday-design">دیزاین مراسم تولد </a>                                                                            <a class="wm-mega-link" href="/birthday/box">باکس تولد</a>                                                                            <a class="wm-mega-link" href="/birthday/packages">پکیج تولد</a>                                                                            <a class="wm-mega-link" href="/birthday/surprise">سورپرایز تولد</a>                                                                            <a class="wm-mega-link" href="/cakes/birthday">کیک تولد</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/proposal">بله برون و خواستگاری</a>                                                                            <a class="wm-mega-link" href="/proposal">گل خواستگاری</a>                                                                            <a class="wm-mega-link" href="/pre-wedding">گل بله برون</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/wedding">عروسی</a>                                                                            <a class="wm-mega-link" href="/wedding/boutonnière">پوشت داماد</a>                                                                            <a class="wm-mega-link" href="/wedding/bridal">دسته گل عروس</a>                                                                            <a class="wm-mega-link" href="/wedding/wedding-car-design">گل ماشین عروس</a>                                                                            <a class="wm-mega-link" href="/cakes/wedding">کیک عروسی و نامزدی</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/baby-flower">تعیین جنسیت و گل نوزاد</a>                                                                            <a class="wm-mega-link" href="/baby-flower">گل نوزاد</a>                                                                            <a class="wm-mega-link" href="/boy-or-girl">تعیین جنسیت</a>                                                                                                </div>
+                                                    <div class="wm-mega-col is-stack">
+                                                                    <a class="wm-mega-h" href="/condolences">گل تسلیت</a>                                                                                                        <a class="wm-mega-h" href="/appreciation">گل قدردانی و تشکر</a>                                                                                                        <a class="wm-mega-h" href="/opening">گل افتتاحیه</a>                                                                                                        <a class="wm-mega-h" href="/corporate-gift">هدیه سازمانی</a>                                                                                                        <a class="wm-mega-h" href="/daily-edit" dir="ltr">Daily Edit</a>                                                                                                </div>
+                                            </div>
+                    <button class="wm-mega-close" type="button" aria-label="بستن">&times;</button>
+                </div>
+                                                                    <div class="wm-mega" id="wm220-p992" aria-hidden="true">
+                    <div class="wm-mega-inner">
+                                                                            <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/branches">وشه استور</a>                                                                            <a class="wm-mega-link" href="/branches/fereshteh">شعبه فرشته</a>                                                                            <a class="wm-mega-link" href="/branches/farmanieh">شعبه فرمانیه</a>                                                                            <a class="wm-mega-link" href="/branches/zaferanieh">شعبه زعفرانیه</a>                                                                                                </div>
+                                                    <div class="wm-mega-col is-stack">
+                                                                    <a class="wm-mega-h" href="/distance">ارسال به سراسر ایران</a>                                                                                                        <a class="wm-mega-h" href="https://wa.me/+989194673046">سفارش از خارج از کشور</a>                                                                                                </div>
+                                                    <div class="wm-mega-col">
+                                                                    <a class="wm-mega-h" href="/?Itemid=957" dir="ltr">Collections</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/classic" dir="ltr">Classic</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/premium" dir="ltr">Premium</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/vip" dir="ltr">VIP</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/vvip" dir="ltr">VVIP</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/for-him" dir="ltr">For Him</a>                                                                            <a class="wm-mega-link" href="/woshe-collections/for-her" dir="ltr">For Her</a>                                                                                                </div>
+                                            </div>
+                    <button class="wm-mega-close" type="button" aria-label="بستن">&times;</button>
+                </div>
+                                            </div>
+    <div class="wm-m" id="wm220-m" role="dialog" aria-modal="true" aria-label="منوی اصلی" aria-hidden="true">
+        <div class="wm-m-bar">
+            <button class="wm-m-close" type="button" aria-label="بستن منو"></button>
+                    </div>
+        <div class="wm-m-body">
+            <ul class="wm-m-list wm-m-d1"><li class="wm-m-item has-sub" style="--i:0"><div class="wm-m-row"><a class="wm-m-link" href="/trending" dir="ltr">Trending at Woshe</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1039" aria-label="Trending at Woshe"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1039"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item"><a class="wm-m-link" href="/trending/lily-bag">لیلی بگ</a></li><li class="wm-m-item"><a class="wm-m-link" href="/trending/rose-pocket">رز بگ</a></li><li class="wm-m-item"><a class="wm-m-link" href="/trending/aura">آئورا</a></li></ul></div></div></li><li class="wm-m-item" style="--i:1"><a class="wm-m-link" href="/motif" dir="ltr">Woshe Motif</a></li><li class="wm-m-item" style="--i:2"><a class="wm-m-link" href="/private-collection" dir="ltr">Private Collection</a></li><li class="wm-m-item has-sub" style="--i:3"><div class="wm-m-row"><a class="wm-m-link" href="/today" dir="ltr">Woshe Today</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s303" aria-label="Woshe Today"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s303"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item"><a class="wm-m-link" href="/today/daily">گل ارسال روز</a></li><li class="wm-m-item"><a class="wm-m-link" href="/today/cacao-roses">کاکائو و رز جاودان روزانه</a></li><li class="wm-m-item"><a class="wm-m-link" href="/today/viptoday">گل VIP ارسال روز</a></li></ul></div></div></li><li class="wm-m-item has-sub" style="--i:4"><div class="wm-m-row"><span class="wm-m-link">گل</span><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s903" aria-label="گل"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s903"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/bouquets">دسته گل</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s905" aria-label="دسته گل"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s905"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/bouquets/teddy-bouquet">دسته گل تدی</a></li><li class="wm-m-item"><a class="wm-m-link" href="/bouquets/classic">دسته گل Classic</a></li><li class="wm-m-item"><a class="wm-m-link" href="/bouquets/vip">دسته گل VIP</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/flower-box">باکس گل</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s907" aria-label="باکس گل"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s907"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/flower-box/classic">باکس گل Classic</a></li><li class="wm-m-item"><a class="wm-m-link" href="/flower-box/vip">باکس گل VIP</a></li><li class="wm-m-item"><a class="wm-m-link" href="/flower-box/kids">باکس گل کودک</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/pots">گلدان</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s908" aria-label="گلدان"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s908"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/pots/orchids">گلدان ارکیده</a></li><li class="wm-m-item"><a class="wm-m-link" href="/pots/clay-pot">گلدان سفالی</a></li></ul></div></div></li><li class="wm-m-item"><a class="wm-m-link" href="/flower-basket">سبد گل</a></li></ul></div></div></li><li class="wm-m-item has-sub" style="--i:5"><div class="wm-m-row"><span class="wm-m-link">مناسبت‌</span><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s902" aria-label="مناسبت‌"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s902"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/birthday">تولد</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s938" aria-label="تولد"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s938"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/birthday/birthday-design">دیزاین مراسم تولد </a></li><li class="wm-m-item"><a class="wm-m-link" href="/birthday/box">باکس تولد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/birthday/packages">پکیج تولد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/birthday/surprise">سورپرایز تولد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/birthday">کیک تولد</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/proposal">بله برون و خواستگاری</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s944" aria-label="بله برون و خواستگاری"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s944"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/proposal">گل خواستگاری</a></li><li class="wm-m-item"><a class="wm-m-link" href="/pre-wedding">گل بله برون</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/wedding">عروسی</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s947" aria-label="عروسی"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s947"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/wedding/boutonnière">پوشت داماد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/wedding/bridal">دسته گل عروس</a></li><li class="wm-m-item"><a class="wm-m-link" href="/wedding/wedding-car-design">گل ماشین عروس</a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/wedding">کیک عروسی و نامزدی</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/baby-flower">تعیین جنسیت و گل نوزاد</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s952" aria-label="تعیین جنسیت و گل نوزاد"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s952"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/baby-flower">گل نوزاد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/boy-or-girl">تعیین جنسیت</a></li></ul></div></div></li><li class="wm-m-item"><a class="wm-m-link" href="/condolences">گل تسلیت</a></li><li class="wm-m-item"><a class="wm-m-link" href="/appreciation">گل قدردانی و تشکر</a></li><li class="wm-m-item"><a class="wm-m-link" href="/opening">گل افتتاحیه</a></li><li class="wm-m-item"><a class="wm-m-link" href="/corporate-gift">هدیه سازمانی</a></li><li class="wm-m-item"><a class="wm-m-link" href="/daily-edit" dir="ltr">Daily Edit</a></li></ul></div></div></li><li class="wm-m-item has-sub" style="--i:6"><div class="wm-m-row"><a class="wm-m-link" href="/cakes">کیک</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s703" aria-label="کیک"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s703"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item"><a class="wm-m-link" href="/cakes/3-mini-cakes">مینی کیک سه تایی</a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/classic-line">کیک کلاسیک </a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/kids-line">کیک کودک </a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/birthday">کیک تولد</a></li><li class="wm-m-item"><a class="wm-m-link" href="/cakes/wedding">کیک عروسی و نامزدی</a></li><li class="wm-m-item"><a class="wm-m-link" href="/balloons">بادکنک</a></li></ul></div></div></li><li class="wm-m-item has-sub" style="--i:7"><div class="wm-m-row"><span class="wm-m-link">وشه</span><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s992" aria-label="وشه"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s992"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d2"><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/branches">وشه استور</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1001" aria-label="وشه استور"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1001"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item"><a class="wm-m-link" href="/branches/fereshteh">شعبه فرشته</a></li><li class="wm-m-item"><a class="wm-m-link" href="/branches/farmanieh">شعبه فرمانیه</a></li><li class="wm-m-item"><a class="wm-m-link" href="/branches/zaferanieh">شعبه زعفرانیه</a></li></ul></div></div></li><li class="wm-m-item"><a class="wm-m-link" href="/distance">ارسال به سراسر ایران</a></li><li class="wm-m-item"><a class="wm-m-link" href="https://wa.me/+989194673046">سفارش از خارج از کشور</a></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/?Itemid=957" dir="ltr">Collections</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1016" aria-label="Collections"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1016"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d3"><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/woshe-collections/classic" dir="ltr">Classic</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1017" aria-label="Classic"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1017"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d4"><li class="wm-m-item"><a class="wm-m-link" href="/bouquets/classic">دسته گل Classic</a></li><li class="wm-m-item"><a class="wm-m-link" href="/flower-box/classic">باکس گل Classic</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/woshe-collections/premium" dir="ltr">Premium</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1021" aria-label="Premium"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1021"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d4"><li class="wm-m-item"><a class="wm-m-link" href="/pots/orchids">گلدان ارکیده</a></li><li class="wm-m-item"><a class="wm-m-link" href="/pots/clay-pot">گلدان سفالی</a></li></ul></div></div></li><li class="wm-m-item has-sub"><div class="wm-m-row"><a class="wm-m-link" href="/woshe-collections/vip" dir="ltr">VIP</a><button type="button" class="wm-m-toggle" data-wm-sub aria-expanded="false" aria-controls="wm220-s1024" aria-label="VIP"><i class="wm-chev"></i></button></div><div class="wm-m-sub" id="wm220-s1024"><div class="wm-m-sub-inner"><ul class="wm-m-list wm-m-d4"><li class="wm-m-item"><a class="wm-m-link" href="/bouquets/vip">دسته گل VIP</a></li><li class="wm-m-item"><a class="wm-m-link" href="/flower-box/vip">باکس گل VIP</a></li></ul></div></div></li><li class="wm-m-item"><a class="wm-m-link" href="/woshe-collections/vvip" dir="ltr">VVIP</a></li><li class="wm-m-item"><a class="wm-m-link" href="/woshe-collections/for-him" dir="ltr">For Him</a></li><li class="wm-m-item"><a class="wm-m-link" href="/woshe-collections/for-her" dir="ltr">For Her</a></li></ul></div></div></li></ul></div></div></li><li class="wm-m-item" style="--i:8"><a class="wm-m-link" href="/cacao-roses">کاکائو و رز</a></li></ul>                    </div>
+    </div>
+</div>
+
+    <div class="icons">
+        <button type="button" class="npss-toggle" data-npss-toggle="npss-238" aria-label="جستجو" aria-haspopup="dialog" aria-expanded="false" aria-controls="npss-238"><svg aria-hidden="true" viewBox="0 0 512 512"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" stroke="none" d="M384 208a176 176 0 1 0 -352 0 176 176 0 1 0 352 0zM343.3 366C307 397.2 259.7 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208c0 51.7-18.8 99-50 135.3L507.3 484.7c6.2 6.2 6.2 16.4 0 22.6s-16.4 6.2-22.6 0L343.3 366z"/></svg></button>
+<div class="npss" id="npss-238" role="dialog" aria-modal="true" aria-label="جستجو" aria-hidden="true" style="--npss-gold:#c9a474" data-npss="{&quot;ajax&quot;:&quot;/index.php?option=com_ajax&amp;module=netparsisearch&amp;method=search&amp;format=json&amp;id=238&quot;,&quot;all&quot;:&quot;/search&quot;,&quot;queryVar&quot;:&quot;q&quot;,&quot;min&quot;:2,&quot;delay&quot;:250,&quot;trigger&quot;:&quot;[data-ws-toggle]&quot;,&quot;shortcut&quot;:true,&quot;suggestions&quot;:[&quot;Burgundy&quot;,&quot;VIP&quot;,&quot;دسته گل&quot;,&quot;باکس گل&quot;,&quot;گلدان&quot;],&quot;labels&quot;:{&quot;products&quot;:&quot;محصولات&quot;,&quot;hcategories&quot;:&quot;کالکشن‌ها&quot;,&quot;categories&quot;:&quot;دسته‌ها&quot;,&quot;articles&quot;:&quot;مطالب&quot;,&quot;all&quot;:&quot;مشاهده همه نتایج برای «%s»&quot;,&quot;empty&quot;:&quot;نتیجه‌ای برای «%s» پیدا نشد&quot;,&quot;error&quot;:&quot;جستجو در حال حاضر در دسترس نیست. برای جستجوی کامل Enter بزنید.&quot;,&quot;hint&quot;:&quot;حداقل %d حرف بنویسید&quot;,&quot;popular&quot;:&quot;جستجوهای پرطرفدار&quot;,&quot;count&quot;:&quot;%d نتیجه&quot;}}">
+    <div class="npss-scrim" data-npss-close></div>
+    <div class="npss-bar">
+        <form class="npss-form" role="search" action="/search" method="get">
+                        <button class="npss-go" type="submit" aria-label="جستجو"><svg aria-hidden="true" viewBox="0 0 512 512"><!--! Font Awesome Pro 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" stroke="none" d="M384 208a176 176 0 1 0 -352 0 176 176 0 1 0 352 0zM343.3 366C307 397.2 259.7 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208c0 51.7-18.8 99-50 135.3L507.3 484.7c6.2 6.2 6.2 16.4 0 22.6s-16.4 6.2-22.6 0L343.3 366z"/></svg></button>
+            <input class="npss-input" type="search" name="q" placeholder="جستجو…" autocomplete="off" enterkeyhint="search" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="npss-238-list" aria-label="عبارت جستجو">
+            <button class="npss-x" type="button" data-npss-close aria-label="بستن جستجو"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </form>
+        <div class="npss-results">
+            <div class="npss-scroll">
+                <div class="npss-list" id="npss-238-list" role="listbox" aria-label="نتایج جستجو"></div>
+            </div>
+        </div>
+        <div class="npss-live" aria-live="polite"></div>
+    </div>
+</div>
+            <div class="nup is-guest" id="nup-239" hidden data-nup="{&quot;trigger&quot;:&quot;header svg[aria-label=\&quot;Login\&quot;]&quot;,&quot;guestLink&quot;:&quot;/auth&quot;,&quot;digits&quot;:true,&quot;label&quot;:&quot;ورود / ثبت نام&quot;}"></div>
+    
+        <button type="button" data-wm-toggle aria-label="منو" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+<!--        <a href="/--><!--"><svg class="d-only" viewBox="0 0 24 24" aria-label="Cart"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></a>-->
+<!--        <svg class="d-only" viewBox="0 0 24 24" aria-label="Login"><circle cx="12" cy="8.2" r="3.6"/><path d="M4.8 20c.9-3.6 3.8-5.6 7.2-5.6s6.3 2 7.2 5.6"/></svg>-->
+    </div>
+</header>
+
+<main class="ct nf">
+    <section class="nf-stage">
+        <div class="nf-art">
+            <svg class="nf-svg" viewBox="0 -70 1000 500" role="img" aria-label="404 — a wilted flower in a vase shaped like a zero">
+                <!-- ground: one continuous line -->
+                <path class="ln d0" pathLength="1" d="M0 400 C 120 401, 200 399, 300 400 S 700 401, 1000 399"/>
+
+                <!-- left 4 -->
+                <path class="ln d1" pathLength="1" d="M272 400 V 150 L 136 322 H 326"/>
+
+                <!-- 0 = the vase -->
+                <g class="vase">
+                    <path class="ln d2" pathLength="1" d="M455 206 C 400 230, 412 330, 430 372 C 442 398, 558 398, 570 372 C 588 330, 600 230, 545 206"/>
+                    <ellipse class="ln d3" pathLength="1" cx="500" cy="204" rx="46" ry="9"/>
+                </g>
+
+                <!-- right 4 -->
+                <path class="ln d4" pathLength="1" d="M812 400 V 150 L 676 322 H 866"/>
+
+                <!-- wilted flower -->
+                <g class="wilt">
+                    <path class="ln d5" pathLength="1" d="M500 206 C 494 128, 512 52, 590 40 C 662 30, 700 76, 702 142"/>
+                    <path class="ln leaf d6" pathLength="1" d="M524 108 C 542 116, 553 136, 547 160 C 530 152, 520 132, 524 108 Z"/>
+                    <path class="ln leaf d6" pathLength="1" d="M498 156 C 481 160, 467 176, 465 194 C 482 190, 495 176, 498 156 Z"/>
+                    <g class="head">
+                        <path class="ln d7" pathLength="1" d="M697 146 C 699 140, 705 140, 707 146"/>
+                        <path class="ln bud d7" pathLength="1" d="M702 146 C 683 149, 674 172, 678 198 L 687 189 L 694 204 L 702 191 L 710 204 L 717 189 L 726 198 C 730 172, 721 149, 702 146 Z"/>
+                        <path class="ln d7" pathLength="1" d="M702 150 C 700 166, 701 178, 702 191"/>
+                    </g>
+                </g>
+
+                <!-- revived flower (after watering) -->
+                <g class="bloom" aria-hidden="true">
+                    <path class="ln" pathLength="1" d="M500 206 C 496 150, 506 90, 500 30"/>
+                    <path class="ln leaf" pathLength="1" d="M501 128 C 519 112, 541 108, 556 114 C 543 130, 520 135, 501 128 Z"/>
+                    <path class="ln leaf" pathLength="1" d="M499 168 C 481 154, 460 152, 446 158 C 460 172, 482 175, 499 168 Z"/>
+                    <path class="ln bud" pathLength="1" d="M500 34 C 476 30, 466 2, 476 -24 C 486 -10, 493 0, 500 4 C 507 0, 514 -10, 524 -24 C 534 2, 524 30, 500 34 Z"/>
+                    <path class="ln" pathLength="1" d="M488 12 C 490 -8, 500 -22, 500 -22 C 500 -22, 510 -8, 512 12"/>
+                </g>
+
+                <!-- fallen petals -->
+                <path class="petal-rest p1" d="M736 396 C 744 388, 758 388, 762 395 C 754 399, 744 400, 736 396 Z"/>
+                <path class="petal-rest p2" d="M640 397 C 646 391, 657 391, 660 397 C 653 400, 646 400, 640 397 Z"/>
+
+                <!-- falling petal -->
+                <g class="fall"><path class="petal" d="M-8 0 C -4 -7, 6 -7, 9 0 C 4 4, -4 4, -8 0 Z"/></g>
+
+                <!-- watering can + drops -->
+                <g class="can" aria-hidden="true">
+                    <path class="ln" d="M344 70 h40 a5 5 0 0 1 5 5 v32 a5 5 0 0 1 -5 5 h-40 a5 5 0 0 1 -5 -5 v-32 a5 5 0 0 1 5 -5 z"/>
+                    <path class="ln" d="M389 104 L 428 80 M389 92 L 424 72"/>
+                    <path class="ln" d="M424 72 l 7 -4 l 4 10 l -7 2 z"/>
+                    <path class="ln" d="M339 80 c-17 1 -19 24 0 25"/>
+                    <path class="ln" d="M350 70 c2 -17 30 -17 32 0"/>
+                </g>
+                <g class="drops" aria-hidden="true">
+                    <circle class="drop" cx="428" cy="122" r="2.6"/>
+                    <circle class="drop" cx="434" cy="126" r="2.2"/>
+                    <circle class="drop" cx="424" cy="128" r="2.4"/>
+                </g>
+            </svg>
+        </div>
+        <div class="nf-copy" dir="ltr" lang="en">
+            <span class="eyebrow nf-in" style="--d:2.6s">ERROR 404 · PAGE NOT FOUND</span>
+            <h1 class="nf-in" style="--d:2.8s"><span class="nf-msg">This page has wilted a little…</span></h1>
+            <p class="nf-in nf-sub" style="--d:3s">Perhaps it was moved, or perhaps it never bloomed at all. But don’t worry — at Woshe, a fresh flower is always waiting for you.</p>
+            <div class="nf-actions nf-in" style="--d:3.2s">
+                <a class="nf-home" href="https://woshe.co">Back to Home</a>
+                <button type="button" class="nf-water"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5c3 4 5.5 7 5.5 10a5.5 5.5 0 0 1-11 0c0-3 2.5-6 5.5-10z"/></svg><span>Give it a sip of water</span></button>
+            </div>
+            <nav class="nf-links nf-in" style="--d:3.4s" aria-label="Suggested links">
+                <span>Or wander over to</span>
+                <a href="https://woshe.co/bouquets">Bouquets</a><i></i><a href="https://woshe.co/flower-box">Flower Boxes</a><i></i><a href="https://woshe.co/today">Woshe Today</a><i></i><a href="https://woshe.co/contact">Contact Us</a>
+            </nav>
+        </div>
+    </section>
+</main>
+
+
+
+
+
+
+
+
+<div hidden="" class="site-grid">
+    <div class="grid-child container-component">
+        <h1 class="page-header">صفحه مورد نظر شما پیدا نشده است.</h1>
+        <div class="card">
+            <div class="card-body">
+                <div id="system-message-container" aria-live="polite"></div>
+
+                <p><strong>در هنگام پردازش درخواست شما خطایی رخ داده است</strong></p>
+                <p>شما به دلایل زیر نمی توانید این سایت را ملاحظه نمایید:</p>
+                <ul>
+                    <li>مطلب <strong>از انتشار خارج شده باشد</strong></li>
+                    <li>JERROR_LAYOUT_MIS_TYPED_ADDRESS</li>
+                    <li>یک موتور جستجو که یک <strong>لیست تاریخ گذشته از این سایت دارد</strong></li>
+                    <li>شما به این صفحه <strong>دسترسی</strong> ندارید</li>
+                </ul>
+                <p>برو به صفحه اصلی</p>
+                <p><a href="/index.php" class="btn btn-secondary"><span class="icon-home" aria-hidden="true"></span> صفحه اصلی</a></p>
+                <hr>
+                <p>اگر واقعا در این مورد مصمم هستید لطفا با سرپرست سایت تماس بگیرید و خطای زیر را گزارش دهید</p>
+                <blockquote>
+                    <span class="badge bg-secondary">404</span> صفحه پیدا نشد                </blockquote>
+                            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="dark">
+    <div class="wrap">
+        <div class="wordmark">WOSHE</div>
+        <div class="foot-grid">
+            <div class="fcol fcontact">
+                <h4>تماس با استور وشه</h4>
+                <dl>
+                    <dt>استور زعفرانیه :</dt><dd>زعفرانیه، فلاحی، مقدس اردبیلی، پلاک ۱۴</dd>
+                    <dt>استور فرشته :</dt><dd>فرشته، مریم شرقی، پلاک ۴۳</dd>
+                    <dt>استور فرمانیه :</dt><dd>فرمانیه ، ابتدای پاسداران ، پلاک ۵۲۱</dd>
+                    <dt>اپراتور فروش ۱ :</dt><dd><a href="tel:09334208699" dir="ltr">09334208699</a></dd>
+                    <dt>اپراتور فروش ۲ :</dt><dd><a href="tel:09126489915" dir="ltr">09126489915</a></dd>
+                    <dt>اپراتور فروش ۳ :</dt><dd><a href="tel:09218436295" dir="ltr">09218436295</a></dd>
+                    <dt>ایمیل :</dt><dd><a href="mailto:contact@woshe.co" dir="ltr">contact@woshe.co</a></dd>
+                    <dt>سفارش از خارج از کشور :</dt><dd><a href="https://wa.me" dir="ltr">contact@woshe.co</a></dd>
+                </dl>
+            </div>
+            <div class="moduletable fcol d-only-f">
+            <h4 >Woshe Moments</h4>        
+<a href="#" >روز پدر</a><a href="#" >روز مادر</a><a href="#" >ولنتاین</a><a href="#" >کریسمس</a><a href="#" >یلدا</a><a href="#" >عید</a></div>
+<div class="moduletable fcol d-only-f">
+            <h4 >Woshe Seasons</h4>        
+<a href="#" >Spring Collection</a><a href="#" >Summer Collection</a><a href="#" >Autumn Collection</a><a href="#" >Winter Collection</a></div>
+<div class="moduletable fcol d-only-f">
+            <h4 >Woshe World</h4>        
+<a href="/mag" >بلاگ</a><a href="/about" >درباره وشه</a><a href="/contact?layout=netparsilight:contactus" >تماس با ما</a><a href="#" >سوالات پرتکرار</a><a href="#" >همکاری سازمانی</a></div>
+
+            <div class="fcol fbadge d-only-f">
+                <div class="enamad-slot">
+                                            <a style="margin: 0;" referrerpolicy='origin' title="ENamad" target='_blank' href='https://trustseal.enamad.ir/?id=248582&Code=uFgUCDp67Qy6aiNLUJnL'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=248582&Code=uFgUCDp67Qy6aiNLUJnL' alt='' style='cursor:pointer; width: 100px;' code='uFgUCDp67Qy6aiNLUJnL'></a>
+                                    </div>
+            </div>
+        </div>
+        <hr class="hairline">
+        <div class="foot-bottom">
+            <span>تمامی حقوق سایت متعلق به استودیو گل وشه است.</span>
+            <div>توسعه یافته توسط <a href="https://netparsi.com" target="_blank">نت‌پارسی</a></div>
+        </div>
+    </div>
+</footer>
+
+<script>
+    /* WOSHE.CO — Product listing page */
+
+    (function(){
+        var h=document.querySelector('header');
+        function u(){ h.classList.toggle('is-scrolled', window.scrollY>40); }
+        window.addEventListener('scroll',u,{passive:true}); u();
+    })();
+    /* reveal on scroll */
+    (function(){
+        var els=document.querySelectorAll('.reveal');
+        if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
+        var io=new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); },{rootMargin:'0px 0px -8% 0px'});
+        els.forEach(function(e){ io.observe(e); });
+    })();
+    /* images: add has-img when a background image is set (data-src or inline style) */
+    (function(){
+        document.querySelectorAll('.c-media').forEach(function(m){
+            var img=m.querySelector('.c-img'), src=m.getAttribute('data-src');
+            if(src){ img.style.backgroundImage="url('"+src+"')"; }
+            if(src || (img.style.backgroundImage && img.style.backgroundImage!=='none')) m.classList.add('has-img');
+        });
+    })();
+    /* soft parallax in image frames + backdrop glow */
+    (function(){
+        var imgs=[].slice.call(document.querySelectorAll('.c-media .c-img'));
+        var g1=document.querySelector('.bg-cream .g1'), g2=document.querySelector('.bg-cream .g2');
+        var cur=window.scrollY, tgt=cur;
+        window.addEventListener('scroll',function(){ tgt=window.scrollY; },{passive:true});
+        (function loop(){
+            cur+=(tgt-cur)*0.08;
+            var vh=window.innerHeight;
+            imgs.forEach(function(el){
+                var r=el.parentNode.getBoundingClientRect();
+                if(r.bottom<0||r.top>vh) return;
+                var p=(r.top+r.height/2-vh/2)/vh;
+
+            });
+            var m=document.body.scrollHeight-vh, f=m>0?cur/m:0;
+            if(g1) g1.style.transform='translate3d('+(f*-20)+'vw,'+(f*60)+'vh,0)';
+            if(g2) g2.style.transform='translate3d('+(f*25)+'vw,'+(f*-40)+'vh,0)';
+            requestAnimationFrame(loop);
+        })();
+    })();
+    /* journal index: highlight current chapter */
+    (function(){
+        var links=[].slice.call(document.querySelectorAll('.j-index a'));
+        if(!links.length||!('IntersectionObserver' in window)) return;
+        var io=new IntersectionObserver(function(en){
+            en.forEach(function(x){ if(x.isIntersecting){ links.forEach(function(l){ l.classList.toggle('active', l.getAttribute('href')==='#'+x.target.id); }); } });
+        },{rootMargin:'-40% 0px -55% 0px'});
+        document.querySelectorAll('.j-ch').forEach(function(c){ io.observe(c); });
+    })();
+    /* mega menu */
+    (function(){
+        var h=document.querySelector('header'), t=h&&h.querySelector('.has-mega'), m=document.getElementById('mega-flowers');
+        if(!h||!t||!m) return;
+        var timer=null, desk=window.matchMedia('(min-width:821px)');
+        function open(){ clearTimeout(timer); h.classList.add('mega-open'); t.setAttribute('aria-expanded','true'); m.setAttribute('aria-hidden','false'); }
+        function close(){ clearTimeout(timer); h.classList.remove('mega-open'); t.setAttribute('aria-expanded','false'); m.setAttribute('aria-hidden','true'); }
+        function later(){ clearTimeout(timer); timer=setTimeout(close,220); }
+        t.addEventListener('mouseenter',function(){ if(desk.matches) open(); });
+        t.addEventListener('click',function(e){ if(!desk.matches) return; e.preventDefault(); h.classList.contains('mega-open')?close():open(); });
+        t.addEventListener('mouseleave',later);
+        m.addEventListener('mouseenter',function(){ clearTimeout(timer); });
+        m.addEventListener('mouseleave',later);
+        m.querySelector('.mega-close').addEventListener('click',close);
+        m.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',close); });
+        document.addEventListener('keydown',function(e){ if(e.key==='Escape') close(); });
+        document.addEventListener('click',function(e){ if(!h.contains(e.target)) close(); });
+        window.addEventListener('scroll',function(){ if(h.classList.contains('mega-open') && Math.abs(window.scrollY-(window._megaY||0))>120) close(); },{passive:true});
+        t.addEventListener('mouseenter',function(){ window._megaY=window.scrollY; });
+    })();
+
+    // (function(){
+    //     document.querySelectorAll('.c-copy').forEach(function(c){
+    //         var ps=c.querySelectorAll(':scope > p'); if(!ps.length) return;
+    //         var first=ps[0];
+    //         var needs = ps.length>1 || first.scrollHeight>first.clientHeight+2;
+    //         if(!needs) return;
+    //         var b=document.createElement('button'); b.type='button'; b.className='c-more'; b.textContent='ادامه';
+    //         var link=c.querySelector('.c-link'); c.insertBefore(b, link);
+    //         b.addEventListener('click',function(){ var o=c.classList.toggle('open'); b.textContent=o?'بستن':'ادامه'; });
+    //     });
+    // })();
+
+    /* product images: set data-src on .p-media to load */
+    (function(){
+        document.querySelectorAll('.p-media').forEach(function(m){
+            var src=m.getAttribute('data-src'), img=m.querySelector('.p-img');
+            if(src){ img.style.backgroundImage="url('"+src+"')"; m.classList.add('has-img'); }
+        });
+        document.querySelectorAll('.p-sort button').forEach(function(b){
+            b.addEventListener('click',function(){ document.querySelectorAll('.p-sort button').forEach(function(x){x.classList.remove('active');}); b.classList.add('active'); });
+        });
+        var cards=[].slice.call(document.querySelectorAll('.p-card'));
+        function stagger(){
+            var g=document.querySelector('.p-grid'); if(!g) return;
+            var cols=getComputedStyle(g).gridTemplateColumns.split(' ').length||1;
+            cards.forEach(function(c,i){ c.style.transitionDelay=((i%cols)*120)+'ms'; });
+        }
+        stagger(); window.addEventListener('resize',stagger);
+    })();
+
+
+    /* Woshe Menu - mod_woshe_menu */
+    (function () {
+        'use strict';
+
+        var roots = document.querySelectorAll('[data-wm]');
+        if (!roots.length) { return; }
+
+        var desk = window.matchMedia('(min-width:821px)');
+        var html = document.documentElement;
+        var lastPointer = 'mouse';
+
+        document.addEventListener('pointerdown', function (e) { lastPointer = e.pointerType || 'mouse'; }, true);
+
+        function onMq(mq, fn) {
+            if (mq.addEventListener) { mq.addEventListener('change', fn); } else { mq.addListener(fn); }
+        }
+
+        Array.prototype.forEach.call(roots, function (root) {
+
+            var header  = root.closest('header');
+            var items   = Array.prototype.slice.call(root.querySelectorAll('.wm-item.has-panel'));
+            var overlay = root.querySelector('.wm-m');
+            var closeBtn = overlay ? overlay.querySelector('.wm-m-close') : null;
+            var toggles = document.querySelectorAll('[data-wm-toggle]');
+
+            /* ======================= DESKTOP: mega + dropdown ======================= */
+            var current = null, timer = null, openY = 0;
+
+            function panelOf(item) {
+                var id = item.getAttribute('data-wm-panel');
+                return id ? document.getElementById(id) : item.querySelector(':scope > .wm-dd');
+            }
+            function triggerOf(item) { return item.querySelector(':scope > .wm-link'); }
+
+            function setState(item, on) {
+                var p = panelOf(item), t = triggerOf(item);
+                item.classList.toggle('is-open', on);
+                if (p) { p.classList.toggle('is-open', on); p.setAttribute('aria-hidden', on ? 'false' : 'true'); }
+                if (t) { t.setAttribute('aria-expanded', on ? 'true' : 'false'); }
+            }
+            function syncHeader() {
+                if (!header) { return; }
+                /* keeps the template's own "mega-open" hook (hides the header veil) */
+                header.classList.toggle('mega-open', !!(current && current.hasAttribute('data-wm-panel')));
+            }
+            function open(item) {
+                clearTimeout(timer);
+                if (current && current !== item) { setState(current, false); }
+                current = item; openY = window.scrollY;
+                setState(item, true); syncHeader();
+            }
+            function close() {
+                clearTimeout(timer);
+                if (current) { setState(current, false); current = null; }
+                syncHeader();
+            }
+            function later() { clearTimeout(timer); timer = setTimeout(close, 220); }
+            function isDummy(el) {
+                var h = el.getAttribute('href');
+                return !h || h === '#' || h.indexOf('javascript:') === 0;
+            }
+
+            items.forEach(function (item) {
+                var t = triggerOf(item), p = panelOf(item);
+                if (!t || !p) { return; }
+
+                item.addEventListener('mouseenter', function () {
+                    if (desk.matches && lastPointer !== 'touch') { open(item); }
+                });
+                item.addEventListener('mouseleave', later);
+                p.addEventListener('mouseenter', function () { clearTimeout(timer); });
+                p.addEventListener('mouseleave', later);
+
+                /* keyboard */
+                item.addEventListener('focusin', function () { if (desk.matches && lastPointer === 'keyboard') { open(item); } });
+                t.addEventListener('keydown', function (e) {
+                    if (!desk.matches) { return; }
+                    if (e.key === 'ArrowDown' || ((e.key === 'Enter' || e.key === ' ') && t.tagName !== 'A')) {
+                        e.preventDefault(); open(item);
+                        var first = p.querySelector('a[href]'); if (first) { first.focus(); }
+                    }
+                });
+                p.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') { close(); t.focus(); }
+                });
+
+                /* click / tap */
+                t.addEventListener('click', function (e) {
+                    if (!desk.matches) { return; }
+                    var isOpen = item.classList.contains('is-open');
+                    if (t.tagName !== 'A' || isDummy(t)) {
+                        e.preventDefault(); isOpen ? close() : open(item);
+                    } else if (lastPointer === 'touch' && !isOpen) {
+                        e.preventDefault(); open(item);
+                    }
+                });
+
+                p.addEventListener('click', function (e) {
+                    if (e.target.closest('a[href], .wm-mega-close')) { close(); }
+                });
+            });
+
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Tab') { lastPointer = 'keyboard'; }
+                if (e.key === 'Escape') { close(); closeM(); }
+            });
+            document.addEventListener('click', function (e) {
+                if (current && !root.contains(e.target)) { close(); }
+            });
+            window.addEventListener('scroll', function () {
+                if (current && Math.abs(window.scrollY - openY) > 120) { close(); }
+            }, { passive: true });
+
+            /* ======================= MOBILE: full-screen menu ======================= */
+            var lastFocus = null;
+
+            function focusables() {
+                return Array.prototype.filter.call(
+                    overlay.querySelectorAll('a[href], button'),
+                    function (el) { return el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden'; }
+                );
+            }
+            function setSub(btn, on) {
+                var sub = document.getElementById(btn.getAttribute('aria-controls'));
+                btn.setAttribute('aria-expanded', on ? 'true' : 'false');
+                if (sub) {
+                    sub.classList.toggle('is-open', on);
+                    if (!on) {   /* closing a level also folds everything below it */
+                        Array.prototype.forEach.call(sub.querySelectorAll('[data-wm-sub][aria-expanded="true"]'), function (c) { setSub(c, false); });
+                    }
+                }
+                var li = btn.closest('.wm-m-item'); if (li) { li.classList.toggle('is-expanded', on); }
+            }
+            function toggleSub(btn) {
+                var on = btn.getAttribute('aria-expanded') !== 'true';
+                var list = btn.closest('ul');
+                /* only one open branch per level */
+                Array.prototype.forEach.call(overlay.querySelectorAll('[data-wm-sub][aria-expanded="true"]'), function (o) {
+                    if (o !== btn && o.closest('ul') === list) { setSub(o, false); }
+                });
+                setSub(btn, on);
+            }
+            function subBtnOf(li) {
+                return li.querySelector(':scope > .wm-m-row > [data-wm-sub]');
+            }
+            function openM() {
+                if (!overlay || overlay.classList.contains('is-open')) { return; }
+                close();
+                lastFocus = document.activeElement;
+                overlay.classList.add('is-open');
+                overlay.setAttribute('aria-hidden', 'false');
+                html.classList.add('wm-lock');
+                Array.prototype.forEach.call(toggles, function (t) { t.setAttribute('aria-expanded', 'true'); });
+                /* open the branch of the current page, at every level */
+                Array.prototype.forEach.call(overlay.querySelectorAll('.wm-m-item.has-sub.is-active'), function (li) {
+                    var b = subBtnOf(li);
+                    if (b && b.getAttribute('aria-expanded') !== 'true') { setSub(b, true); }
+                });
+                setTimeout(function () { if (closeBtn) { closeBtn.focus(); } }, 60);
+            }
+            function closeM() {
+                if (!overlay || !overlay.classList.contains('is-open')) { return; }
+                overlay.classList.remove('is-open');
+                overlay.setAttribute('aria-hidden', 'true');
+                html.classList.remove('wm-lock');
+                Array.prototype.forEach.call(toggles, function (t) { t.setAttribute('aria-expanded', 'false'); });
+                if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+            }
+
+            if (overlay) {
+                Array.prototype.forEach.call(toggles, function (t) {
+                    t.addEventListener('click', function (e) {
+                        e.preventDefault();
+                        overlay.classList.contains('is-open') ? closeM() : openM();
+                    });
+                });
+                if (closeBtn) { closeBtn.addEventListener('click', closeM); }
+
+                overlay.addEventListener('click', function (e) {
+                    var b = e.target.closest('[data-wm-sub]');
+                    if (b) { e.preventDefault(); toggleSub(b); return; }
+                    var a = e.target.closest('a[href]');
+                    if (a) {
+                        var h = a.getAttribute('href');
+                        var li = a.closest('.wm-m-item');
+                        var tb = li ? subBtnOf(li) : null;
+                        if (tb && (!h || h === '#')) { e.preventDefault(); toggleSub(tb); return; }   /* "#" parent = just a folder */
+                        closeM();
+                    }
+                });
+
+                /* focus trap */
+                overlay.addEventListener('keydown', function (e) {
+                    if (e.key !== 'Tab') { return; }
+                    var f = focusables(); if (!f.length) { return; }
+                    var first = f[0], last = f[f.length - 1];
+                    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+                });
+            }
+
+            onMq(desk, function (e) { if (e.matches) { closeM(); } else { close(); } });
+        });
+    })();
+
+    /* Search panel */
+    (function () {
+        'use strict';
+        var panel = document.getElementById('ws');
+        var btn = document.querySelector('[data-ws-toggle]');
+        if (!panel || !btn) { return; }
+        var input = panel.querySelector('.ws-input');
+        var form = panel.querySelector('.ws-form');
+        var closers = panel.querySelectorAll('[data-ws-close]');
+        var lastFocus = null;
+
+        function isOpen() { return panel.classList.contains('is-open'); }
+        function open() {
+            if (isOpen()) { return; }
+            lastFocus = document.activeElement;
+            panel.classList.add('is-open');
+            panel.setAttribute('aria-hidden', 'false');
+            btn.setAttribute('aria-expanded', 'true');
+            setTimeout(function () { input.focus(); }, 80);
+        }
+        function close() {
+            if (!isOpen()) { return; }
+            panel.classList.remove('is-open');
+            panel.setAttribute('aria-hidden', 'true');
+            btn.setAttribute('aria-expanded', 'false');
+            if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+        }
+
+        btn.addEventListener('click', function () { isOpen() ? close() : open(); });
+        Array.prototype.forEach.call(closers, function (c) { c.addEventListener('click', close); });
+
+        document.addEventListener('keydown', function (e) {
+            if (!isOpen()) { return; }
+            if (e.key === 'Escape') { close(); return; }
+            if (e.key === 'Tab') {                       /* keep focus inside the panel */
+                var f = panel.querySelectorAll('input, button');
+                var first = f[0], last = f[f.length - 1];
+                if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+                else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+            }
+        });
+
+        form.addEventListener('submit', function (e) {
+            if (!input.value.trim()) { e.preventDefault(); input.focus(); }   /* ignore empty searches */
+        });
+    })();
+
+</script>
+
+
+<script>
+    /* ===== 404: water the flower ===== */
+    (function(){
+        var art=document.querySelector('.nf-art'), btn=document.querySelector('.nf-water'), msg=document.querySelector('.nf-msg');
+        if(!art||!btn||!msg) return;
+        var label=btn.querySelector('span'), first=msg.textContent;
+        function say(t){ msg.classList.add('out'); setTimeout(function(){ msg.textContent=t; msg.classList.remove('out'); },450); }
+        btn.addEventListener('click',function(){
+            btn.disabled=true;
+            art.classList.add('nf-watering');
+            say('Just a moment…');
+            setTimeout(function(){
+                art.classList.remove('nf-watering');
+                art.classList.add('nf-revived');
+                say('She’s feeling better! Now let’s get you home, too.');
+            },2200);
+            setTimeout(function(){
+                art.classList.remove('nf-revived');
+                say('…but this page still couldn’t be found.');
+                btn.disabled=false; label.textContent='Water it again';
+            },9500);
+            setTimeout(function(){ say(first); },14000);
+        });
+    })();
+
+</script>
+
+
+
+</body>
+</html>

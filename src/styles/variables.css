@@ -1,3 +1,11 @@
+@font-face {
+  font-family: "Anjoman";
+  font-weight: 300 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("/assets/fonts/Anjoman-Regular.woff2") format("woff2");
+}
+
 /* ---------- Design tokens (استخراج‌شده از CSS نسخه اصلی) ---------- */
 :root {
   --wine: #6e2430;
@@ -39,7 +47,7 @@
   --bg: #f3ece1;
   --bg-2: #ece3d5;
   --ink: #5a4a38;
-  --ink-soft: #6f6152;
+  --ink-soft: #86745f;
   --mute: #a89886;
   --accent: #c2ae92;
   --line: rgba(90, 74, 56, 0.14);

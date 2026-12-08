@@ -344,24 +344,6 @@
     margin-top: 0.6rem;
   }
 
-  /* ---------- Header ---------- */
-  .site-header .bar {
-    padding: 1.2rem var(--pad);
-  }
-
-  .site-header .wordmark {
-    font-size: 1.1rem;
-  }
-
-  .site-header .icons {
-    gap: 0.95rem;
-  }
-
-  .site-header .icons svg {
-    width: 17px;
-    height: 17px;
-  }
-
   .menu-panel,
   .cart-panel {
     width: 100%;

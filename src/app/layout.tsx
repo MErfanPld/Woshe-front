@@ -21,7 +21,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="theme-light">
         <ThemeSetter />
         <PWARegister />
-        <div id="site-header"><Header /></div>
+        <div className="site-header" id="site-header"><Header /></div>
         <main id="app" className="site-main">{children}</main>
         <div id="site-footer"><Footer /></div>
       </body>

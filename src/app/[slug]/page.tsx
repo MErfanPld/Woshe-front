@@ -1,12 +1,9 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import ProductCard from '@/components/ui/ProductCard';
 import { COLLECTIONS, PRODUCTS } from '@/data/data';
 
 const KNOWN = new Set(['flower-box','birthday','wedding','ceremonies','propose','baby-shower','pots','royal','condolences','pastries','today']);
-
-function money(v: number) {
-  return new Intl.NumberFormat('fa-IR').format(v).replace(/٬/g, ',');
-}
 
 function filterProducts(col: any) {
   if (!col?.filter) return PRODUCTS;
@@ -38,20 +35,14 @@ export default async function CollectionLanding({ params }: { params: Promise<{ 
           <p className="c-lead reveal in">{col.desc}</p>
         </div>
       </section>
-      <section className="wrap p-listing">
+      <section className="wrap p-listing p-grid-wrap">
         <div className="p-toolbar">
           <span className="p-count">{new Intl.NumberFormat('fa-IR').format(items.length)} محصول</span>
         </div>
         {items.length ? (
           <div className="p-grid">
             {items.map((p: any) => (
-              <Link key={p.slug} href={`/product/${p.slug}`} className="p-card reveal">
-                <div className="p-media"><img src={p.image} alt={p.name} loading="lazy" /></div>
-                <span className="p-name">{p.name}</span>
-                <span className="p-meta">
-                  <span className="p-price">{money(p.price)} <small>تومان</small></span>
-                </span>
-              </Link>
+              <ProductCard key={p.slug} p={p} />
             ))}
           </div>
         ) : (

@@ -521,12 +521,12 @@ export const MENU = [
     latin: true,
     href: '/categories',
     children: [
-      { label: 'لیلی بگ', href: '/categories/rose-bag' },
+      { label: 'لیلی بگ', href: '/bouquets' },
       { label: 'رز بگ', href: '/categories/rose-bag' },
-      { label: 'آئورا', href: '/categories/rose-bag' }
+      { label: 'آئورا', href: '/bouquets/vip' }
     ]
   },
-  { label: 'Woshe Motif', latin: true, href: '/categories' },
+  { label: 'Woshe Motif', latin: true, href: '/bouquets' },
   { label: 'Private Collection', latin: true, href: '/bouquets/vip' },
   {
     label: 'Woshe Today',
@@ -539,28 +539,8 @@ export const MENU = [
     ]
   },
   {
-    label: 'کیک',
-    href: '/categories/cakes',
-    children: [
-      { label: 'مینی کیک سه تایی', href: '/categories/cakes' },
-      { label: 'کیک کلاسیک', href: '/categories/cakes' },
-      { label: 'کیک کودک', href: '/categories/cakes' },
-      { label: 'کیک تولد', href: '/categories/cakes' },
-      { label: 'کیک عروسی و نامزدی', href: '/categories/cakes' },
-      { label: 'بادکنک', href: '/categories/balloons' }
-    ]
-  },
-  {
-    label: 'کاکائو و رز',
-    href: '/categories/rose-bag',
-    children: [
-      { label: 'رز جاودان', href: '/categories/rose-bag' },
-      { label: 'باکس کاکائو', href: '/categories/flower-box' }
-    ]
-  },
-  {
-    label: 'دسته‌بندی‌ها',
-    href: '/categories',
+    label: 'گل',
+    href: '/bouquets',
     columns: [
       {
         head: 'دسته گل',
@@ -589,44 +569,68 @@ export const MENU = [
     ]
   },
   {
-    label: 'مناسبت‌ها',
+    label: 'مناسبت‌',
     href: '/categories',
     columns: [
       {
         head: 'تولد',
         links: [
+          { label: 'دیزاین مراسم تولد', href: '/categories/cakes' },
           { label: 'باکس تولد', href: '/categories/cakes' },
-          { label: 'کیک تولد', href: '/categories/cakes' },
-          { label: 'سورپرایز تولد', href: '/categories/balloons' }
+          { label: 'پکیج تولد', href: '/categories/cakes' },
+          { label: 'سورپرایز تولد', href: '/categories/balloons' },
+          { label: 'کیک تولد', href: '/categories/cakes' }
+        ]
+      },
+      {
+        head: 'بله برون و خواستگاری',
+        links: [
+          { label: 'گل خواستگاری', href: '/categories/wedding' },
+          { label: 'گل بله برون', href: '/categories/wedding' }
         ]
       },
       {
         head: 'عروسی',
         links: [
+          { label: 'پوشت داماد', href: '/categories/wedding' },
           { label: 'دسته گل عروس', href: '/categories/wedding' },
           { label: 'گل ماشین عروس', href: '/categories/wedding' },
           { label: 'کیک عروسی و نامزدی', href: '/categories/cakes' }
         ]
       },
       {
-        head: 'گل تسلیت',
-        links: [
-          { label: 'عرض تسلیت', href: '/categories/condolences' },
-          { label: 'گل افتتاحیه', href: '/categories' },
-          { label: 'هدیه سازمانی', href: '/categories' }
-        ]
-      },
-      {
-        head: 'تعیین جنسیت',
+        head: 'تعیین جنسیت و گل نوزاد',
         links: [
           { label: 'گل نوزاد', href: '/categories/baby-flower' },
           { label: 'تعیین جنسیت', href: '/categories/baby-flower' }
+        ]
+      },
+      {
+        head: 'گل تسلیت',
+        links: [
+          { label: 'گل تسلیت', href: '/categories/condolences' },
+          { label: 'گل قدردانی و تشکر', href: '/categories' },
+          { label: 'گل افتتاحیه', href: '/categories' },
+          { label: 'هدیه سازمانی', href: '/categories' },
+          { label: 'Daily Edit', href: '/journal' }
         ]
       }
     ]
   },
   {
-    label: 'وشه استور',
+    label: 'کیک',
+    href: '/categories/cakes',
+    children: [
+      { label: 'مینی کیک سه تایی', href: '/categories/cakes' },
+      { label: 'کیک کلاسیک', href: '/categories/cakes' },
+      { label: 'کیک کودک', href: '/categories/cakes' },
+      { label: 'کیک تولد', href: '/categories/cakes' },
+      { label: 'کیک عروسی و نامزدی', href: '/categories/cakes' },
+      { label: 'بادکنک', href: '/categories/balloons' }
+    ]
+  },
+  {
+    label: 'وشه',
     href: '/branches',
     columns: [
       {
@@ -638,17 +642,23 @@ export const MENU = [
         ]
       },
       {
+        head: 'ارسال به سراسر ایران',
+        links: [{ label: 'ارسال به سراسر ایران', href: '/branches' }]
+      },
+      {
         head: 'Collections',
         links: [
           { label: 'Classic', href: '/bouquets/classic' },
           { label: 'Premium', href: '/bouquets/vip' },
           { label: 'VIP', href: '/bouquets/vip' },
+          { label: 'VVIP', href: '/bouquets/vip' },
           { label: 'For Him', href: '/bouquets' },
           { label: 'For Her', href: '/bouquets' }
         ]
       }
     ]
-  }
+  },
+  { label: 'کاکائو و رز', href: '/categories/rose-bag' }
 ];
 
 export const COLLECTIONS = [
