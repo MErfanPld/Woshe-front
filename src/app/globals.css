@@ -1,0 +1,14 @@
+@import '../styles/reset.css';
+@import '../styles/variables.css';
+@import '../styles/global.css';
+@import '../styles/layout.css';
+@import '../styles/components.css';
+@import '../styles/responsive.css';
+@import '../styles/pages/home.css';
+@import '../styles/pages/branches.css';
+@import '../styles/pages/categories.css';
+@import '../styles/pages/bouquets.css';
+@import '../styles/pages/product.css';
+@import '../styles/pages/auth.css';
+@import '../styles/pages/account.css';
+@import '../styles/pages/extras.css';

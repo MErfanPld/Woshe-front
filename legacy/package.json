@@ -1,0 +1,14 @@
+{
+  "name": "woshe-rebuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "بازسازی فرانت‌اند وب‌سایت Woshe.co با HTML، CSS و JavaScript خالص",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "dev": "node serve.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

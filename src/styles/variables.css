@@ -1,0 +1,52 @@
+/* ---------- Design tokens (استخراج‌شده از CSS نسخه اصلی) ---------- */
+:root {
+  --wine: #6e2430;
+  --wine-deep: #4a1820;
+  --gold: #a67a45;
+  --gold-line: rgba(201, 164, 116, 0.18);
+  --gold-line-strong: rgba(201, 164, 116, 0.7);
+
+  --serif: "Anjoman", "Vazirmatn", sans-serif;
+  --sans: "Anjoman", "Vazirmatn", sans-serif;
+  --latin: "Maven Pro", sans-serif;
+
+  --header-h: 4.4rem;
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur: 0.45s;
+  --wrap: 1180px;
+  --pad: 6vw;
+}
+
+/* تم تیره — صفحه اصلی */
+.theme-dark {
+  --bg: #2d1e14;
+  --bg-2: #241a12;
+  --ink: #efe5d6;
+  --ink-soft: #b8a58d;
+  --mute: #8f7f6d;
+  --accent: #c9a474;
+  --line: rgba(201, 164, 116, 0.18);
+  --card: #141210;
+  --footer-bg: #211d19;
+  --footer-ink: #d8cfc0;
+  --footer-line: #3a332b;
+  --header-ink: #f8f4ec;
+}
+
+/* تم روشن — صفحات داخلی */
+.theme-light {
+  --bg: #f3ece1;
+  --bg-2: #ece3d5;
+  --ink: #5a4a38;
+  --ink-soft: #6f6152;
+  --mute: #a89886;
+  --accent: #c2ae92;
+  --line: rgba(90, 74, 56, 0.14);
+  --card: #fffdf9;
+  --footer-bg: transparent;
+  --footer-ink: #6f6152;
+  --footer-line: rgba(90, 74, 56, 0.14);
+  --header-ink: #5a4a38;
+  --ink-strong: #3f3327;
+}

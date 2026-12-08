@@ -1,0 +1,145 @@
+/* =========================================================
+   Auth pages (ورود / ثبت‌نام)
+   ========================================================= */
+body[data-page="auth"] #site-header,
+body[data-page="auth"] #site-footer {
+  display: none;
+}
+
+body[data-page="auth"] .auth-page {
+  padding-top: 4rem;
+}
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8rem 6vw 4rem;
+}
+
+.auth-card {
+  width: min(26rem, 100%);
+  background: #fffdf9;
+  border: 1px solid var(--line);
+  padding: 2.4rem 2rem 2rem;
+  position: relative;
+}
+
+.auth-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.8rem;
+}
+
+.auth-logo img {
+  width: 72px;
+  height: auto;
+  opacity: 0.9;
+}
+
+.auth-card h1 {
+  font-size: 1.05rem;
+  font-weight: 500;
+  text-align: center;
+  color: var(--ink);
+  margin-bottom: 0.4rem;
+}
+
+.auth-sub {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--mute);
+  margin-bottom: 1.8rem;
+  line-height: 1.9;
+}
+
+.auth-card .eyebrow {
+  text-align: center;
+  margin-bottom: 0.8rem;
+  color: var(--mute);
+}
+
+.auth-tabs {
+  display: flex;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 1.6rem;
+}
+
+.auth-tabs a {
+  flex: 1;
+  text-align: center;
+  padding: 0.6rem 0;
+  font-size: 0.8rem;
+  color: var(--mute);
+  border-bottom: 1px solid transparent;
+  margin-bottom: -1px;
+  transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.auth-tabs a:hover {
+  color: var(--ink);
+}
+
+.auth-tabs a.is-active {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
+}
+
+.auth-foot {
+  margin-top: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: center;
+  font-size: 0.76rem;
+  color: var(--mute);
+}
+
+.auth-foot a {
+  color: var(--ink);
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 1px;
+}
+
+.auth-note {
+  margin-top: 1.2rem;
+  font-size: 0.68rem;
+  line-height: 1.9;
+  color: var(--mute);
+  text-align: center;
+  border-top: 1px solid var(--line);
+  padding-top: 0.9rem;
+}
+
+.auth-strength {
+  height: 2px;
+  background: var(--line);
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.auth-strength i {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: var(--accent);
+  transition: width 0.35s ease, background-color 0.35s ease;
+}
+
+.auth-success {
+  text-align: center;
+  padding: 1rem 0 0.4rem;
+}
+
+.auth-success h2 {
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 0.6rem;
+  color: var(--ink);
+}
+
+.auth-success p {
+  font-size: 0.8rem;
+  line-height: 2;
+  margin-bottom: 1.4rem;
+}
