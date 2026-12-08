@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import PWARegister from '@/components/PWARegister';
+import ThemeSetter from '@/components/ThemeSetter';
 
 const vazir = Vazirmatn({ subsets: ['arabic'], variable: '--font-vazir', display: 'swap' });
 const maven = Maven_Pro({ subsets: ['latin'], variable: '--font-maven', display: 'swap' });
@@ -17,7 +18,8 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="fa" dir="rtl" className={`${vazir.variable} ${maven.variable}`}>
-      <body className="theme-dark">
+      <body className="theme-light">
+        <ThemeSetter />
         <PWARegister />
         <div id="site-header"><Header /></div>
         <main id="app" className="site-main">{children}</main>

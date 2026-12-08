@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import HeroVideo from '@/components/HeroVideo';
 import { BENTO, OCCASIONS, PRODUCTS, BRANCHES, INSTA } from '@/data/data';
 
 export default function HomePage() {
@@ -6,7 +7,7 @@ export default function HomePage() {
     <>
       <section className="hero" aria-label="استودیو گل وشه">
         <div className="hero-media">
-          <video className="hero-video" muted playsInline loop autoPlay preload="auto" aria-hidden="true" />
+          <HeroVideo />
         </div>
         <a className="hero-scroll" href="#collections" aria-label="ادامه">
           <span>Scroll</span>
