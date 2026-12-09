@@ -1509,7 +1509,56 @@ html[dir="rtl"] .wm-m-link[dir="ltr"] { text-align: right; }
   border-color: var(--wm-line);
 }
 .theme-light .dnav-dd-link,
-.theme-light .dnav-mega-link { color: var(--mute); }
+.theme-light .dnav-mega-link { color: var(--ink-soft); }
 .theme-light .dnav-dd-link:hover,
 .theme-light .dnav-mega-link:hover,
 .theme-light .dnav-mega-h { color: #5a4a38; }
+
+/* =========================================================
+   Header on light (inner) pages
+   - dark ink and no glow, so the links stay readable on cream
+   - one translucent glass layer for the scrolled state on every page
+   ========================================================= */
+.theme-light .site-header .bar {
+  color: var(--ink-strong);
+}
+
+.theme-light .site-header .wordmark,
+.theme-light .site-header .dnav,
+.theme-light .site-header .dnav-link {
+  text-shadow: none;
+}
+
+.theme-light .site-header .dnav-link {
+  color: var(--ink-strong);
+  opacity: 1;
+}
+
+.theme-light .site-header .dnav-link:hover {
+  color: var(--ink-strong);
+  opacity: 0.62;
+}
+
+.theme-light .site-header .dnav-link.is-active,
+.theme-light .site-header .dnav-link.is-active:hover {
+  color: #8a5a2a;
+  opacity: 1;
+}
+
+.theme-light .dnav-item:hover > .dnav-link::after,
+.theme-light .dnav-item:focus-within > .dnav-link::after {
+  background: currentColor;
+  opacity: 0.45;
+}
+
+.site-header .bar::before {
+  background: rgba(32, 20, 13, 0.72);
+  -webkit-backdrop-filter: blur(14px) saturate(1.05);
+  backdrop-filter: blur(14px) saturate(1.05);
+  border-bottom: 1px solid rgba(201, 164, 116, 0.16);
+}
+
+.theme-light .site-header .bar::before {
+  background: rgba(248, 243, 235, 0.72);
+  border-bottom: 1px solid var(--line);
+}

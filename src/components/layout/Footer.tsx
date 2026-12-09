@@ -23,8 +23,8 @@ export default function Footer() {
           {FOOTER_GROUPS.map((group: any) => (
             <div className="fcol foot-col" key={group.title}>
               <h4>{group.title}</h4>
-              {group.links.map((l: any) => (
-                <Link href={l.href} key={l.href}>{l.label}</Link>
+              {group.links.map((l: any, i: number) => (
+                <Link href={l.href} key={`${l.label}-${i}`}>{l.label}</Link>
               ))}
             </div>
           ))}

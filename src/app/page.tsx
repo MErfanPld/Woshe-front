@@ -146,8 +146,8 @@ export default function HomePage() {
           <h2>در اینستاگرام وشه</h2>
         </div>
         <div className="insta-grid">
-          {INSTA.map((item: any) => (
-            <a key={item.href} className="cell" href={item.href} target="_blank" rel="noopener noreferrer" style={{ backgroundImage: `url('${item.image}')` }} aria-label="اینستاگرام وشه">
+          {INSTA.map((item: any, i: number) => (
+            <a key={`${item.image}-${i}`} className="cell" href={item.href} target="_blank" rel="noopener noreferrer" style={{ backgroundImage: `url('${item.image}')` }} aria-label="اینستاگرام وشه">
               <span className="ig">{item.label}</span>
             </a>
           ))}
