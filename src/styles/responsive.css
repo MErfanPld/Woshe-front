@@ -413,8 +413,17 @@
 
   .bento {
     gap: 0.7rem;
-    grid-template-rows: auto 62vw 62vw 62vw 62vw;
+    grid-template-rows: auto;
   }
+
+  /* هر کارت ارتفاعش را از نسبت تصویر موبایل می‌گیرد تا تصویر و متن آن نصفه نشود */
+  .bento .t7 { aspect-ratio: 1200 / 800; }
+  .bento .t1 { aspect-ratio: 2576 / 1504; }
+  .bento .t2 { aspect-ratio: 900 / 1090; }
+  .bento .t3 { aspect-ratio: 900 / 1081; }
+  .bento .t4 { aspect-ratio: 1200 / 692; }
+  .bento .t5 { aspect-ratio: 900 / 1081; }
+  .bento .t6 { aspect-ratio: 900 / 1081; }
 
   .bento .tile::before {
     inset: 10px;
@@ -466,8 +475,8 @@
   }
 
   .beyond {
-    height: 44vh;
-    min-height: 260px;
+    height: 40vh;
+    min-height: 280px;
   }
 
   .bs-slide {
