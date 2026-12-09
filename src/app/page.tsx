@@ -10,7 +10,7 @@ export default function HomePage() {
         <div className="hero-media">
           <HeroVideo />
         </div>
-        <a className="hero-scroll" href="#collections" aria-label="ادامه">
+        <a className="hero-scroll" href="#collections">
           <span>Scroll</span>
           <i></i>
         </a>
@@ -29,8 +29,9 @@ export default function HomePage() {
         </div>
         <div className="bento">
           {BENTO.map((tile: any) => (
-            <Link key={tile.key} href={tile.href} className={`tile ${tile.key}`} aria-label={tile.label} style={{ ['--tile-d' as any]: `url('${tile.desktop}')`, ['--tile-m' as any]: `url('${tile.mobile}')` }}>
-              <div className="tile-bg"></div>
+            <Link key={tile.key} href={tile.href} className={`tile ${tile.key}`} aria-label={tile.label}>
+              <div className="tile-bg tile-bg-d" style={{ backgroundImage: `url('${tile.desktop}')` }}></div>
+              <div className="tile-bg tile-bg-m" style={{ backgroundImage: `url('${tile.mobile}')` }}></div>
             </Link>
           ))}
         </div>
@@ -103,7 +104,7 @@ export default function HomePage() {
         <div className="bs-carousel">
           <div className="bs-track">
             {PRODUCTS.slice(0, 8).map((p: any) => (
-              <Link key={p.slug} href={`/product/${p.slug}`} className="bs-slide" aria-label={p.name}>
+              <Link key={p.slug} href={`/product/${p.slug}`} className="bs-slide">
                 <div className="bs-slide-media"><img src={p.image} alt={p.name} loading="lazy" /></div>
                 <div className="bs-slide-info">
                   <h3>{p.name}</h3>
@@ -147,7 +148,7 @@ export default function HomePage() {
         </div>
         <div className="insta-grid">
           {INSTA.map((item: any, i: number) => (
-            <a key={`${item.image}-${i}`} className="cell" href={item.href} target="_blank" rel="noopener noreferrer" style={{ backgroundImage: `url('${item.image}')` }} aria-label="اینستاگرام وشه">
+            <a key={`${item.image}-${i}`} className="cell" href={item.href} target="_blank" rel="noopener noreferrer" style={{ backgroundImage: `url('${item.image}')` }} aria-label={`${item.label} در اینستاگرام`}>
               <span className="ig">{item.label}</span>
             </a>
           ))}

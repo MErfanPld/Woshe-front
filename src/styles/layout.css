@@ -178,7 +178,7 @@
   padding-inline-start: 0;
 }
 
-.foot-grid h4 {
+.foot-grid h2 {
   font-family: var(--sans);
   font-weight: 400;
   font-size: 0.86rem;
@@ -186,7 +186,7 @@
   margin-bottom: 1.3rem;
 }
 
-.theme-dark .site-footer h4 {
+.theme-dark .site-footer h2 {
   color: #efe5d6;
 }
 
@@ -211,14 +211,18 @@
 }
 
 .fcontact dl {
+  display: block;
+  margin: 0;
+}
+
+.fcontact .frow {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 0.1rem 0.5rem;
 }
 
 .fcontact dt {
-  color: var(--footer-ink);
-  opacity: 0.7;
+  color: var(--ink-soft);
   margin: 0;
 }
 
@@ -254,7 +258,6 @@
   font-size: 0.74rem;
   font-weight: 300;
   color: var(--footer-ink);
-  opacity: 0.9;
 }
 
 .foot-bottom a {

@@ -15,9 +15,9 @@ function Content() {
       <span className="eyebrow">Search</span>
       <h1>جستجو</h1>
       <p>نتایج برای «{q}»</p>
-      <h3>{cats.length} دسته‌بندی</h3>
+      <h2>{cats.length} دسته‌بندی</h2>
       <div className="p-grid">
-        {cats.map((c: any) => <Link key={c.slug} href={`/categories/${c.slug}`} className="p-card"><div className="p-media"><img src={c.image} alt={c.fa} /></div><span className="p-name">{c.fa}</span></Link>)}
+        {cats.map((c: any) => <Link key={c.slug} href={`/categories/${c.slug}`} className="p-card"><div className="p-media"><img src={c.image} alt="" loading="lazy" decoding="async" /></div><span className="p-name">{c.fa}</span></Link>)}
       </div>
       <div className="p-grid" style={{ marginTop: '1rem' }}>
         {prods.map((p: any) => <ProductCard key={p.slug} p={p} />)}

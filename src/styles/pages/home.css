@@ -235,8 +235,10 @@
   grid-row: 5 / 6;
 }
 
-.bento .tile-bg {
-  background-image: var(--tile-d);
+/* The mobile crop is only fetched on small screens: a display:none layer
+   does not download its background image. */
+.bento .tile-bg-m {
+  display: none;
 }
 
 /* =========================================================

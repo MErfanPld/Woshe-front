@@ -1,7 +1,7 @@
 /* Woshe PWA service worker.
    Pages are network-first so a new deploy is picked up on the next load.
    Static files are cache-first with a background refresh. */
-const CACHE = 'woshe-v3';
+const CACHE = 'woshe-v4';
 const SHELL = '/';
 
 self.addEventListener('install', (event) => {

@@ -31,7 +31,7 @@ export default function CartPage() {
               <div className="cart-item" key={r.slug + (r.option || '')}>
                 <Link href={`/product/${r.slug}`} className="cart-thumb">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={r.product?.image} alt={r.product?.name || r.slug} />
+                  <img src={r.product?.image} alt={r.product?.name || r.slug} loading="lazy" decoding="async" />
                 </Link>
                 <div>
                   <Link className="ci-name" href={`/product/${r.slug}`}>{r.product?.name || r.slug}</Link>

@@ -95,8 +95,12 @@
   }
 
   /* روی موبایل نسخه‌ی برش‌خورده‌ی تصاویر استفاده می‌شود */
-  .bento .tile-bg {
-    background-image: var(--tile-m, var(--tile-d));
+  .bento .tile-bg-d {
+    display: none;
+  }
+
+  .bento .tile-bg-m {
+    display: block;
   }
 
   /* ---------- Editorial ---------- */

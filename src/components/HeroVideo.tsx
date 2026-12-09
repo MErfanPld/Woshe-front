@@ -12,5 +12,17 @@ export default function HeroVideo() {
     v.addEventListener('canplay', play, { once: true });
     play();
   }, []);
-  return <video ref={ref} className="hero-video" muted playsInline loop autoPlay preload="auto" aria-hidden="true" />;
+  return (
+    <video
+      ref={ref}
+      className="hero-video"
+      poster="/assets/images/general/hero-poster.jpg"
+      muted
+      playsInline
+      loop
+      autoPlay
+      preload="metadata"
+      aria-hidden="true"
+    />
+  );
 }

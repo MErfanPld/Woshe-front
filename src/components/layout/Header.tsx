@@ -65,7 +65,7 @@ export default function Header() {
   return (
     <>
       <header className="bar" id="site-bar">
-        <Link className="wordmark" href="/" aria-label={SITE.name}>{SITE.wordmark}</Link>
+        <Link className="wordmark" href="/" aria-label={SITE.wordmark}>{SITE.wordmark}</Link>
 
         <nav className="dnav" aria-label="منوی اصلی">
           <ul className="dnav-list">
